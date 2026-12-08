@@ -2018,5 +2018,165 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "source": "Αυτοτελής μαθηματική απόδειξη στην επεξήγηση",
     "verifiedAt": "2026-12-08",
     "reviewStatus": "verified"
+  },
+  {
+    "id": "qc-gk-001",
+    "q": "Ποια είναι η μονάδα μέτρησης της ηλεκτρικής χωρητικότητας στο SI;",
+    "o": [
+      "Χένρι",
+      "Φαράντ",
+      "Βέμπερ",
+      "Τέσλα"
+    ],
+    "a": 1,
+    "h": "",
+    "r": "Η χωρητικότητα μετριέται σε φαράντ (F).",
+    "img": "",
+    "category": "science",
+    "difficulty": 3,
+    "difficultyBasis": "editorial-estimate",
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "qc-gk-002",
+    "q": "Ποιο στοιχείο έχει ατομικό αριθμό 74;",
+    "o": [
+      "Ρήνιο",
+      "Ταντάλιο",
+      "Βολφράμιο",
+      "Όσμιο"
+    ],
+    "a": 2,
+    "h": "",
+    "r": "Ο ατομικός αριθμός του W είναι 74.",
+    "img": "",
+    "category": "science",
+    "difficulty": 4,
+    "difficultyBasis": "editorial-estimate",
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "qc-gk-003",
+    "q": "Ποια συνθήκη του 1648 συνδέεται με τη λήξη του Τριακονταετούς Πολέμου;",
+    "o": [
+      "Συνθήκη της Ουτρέχτης",
+      "Συνθήκη της Τορδεσίγιας",
+      "Ειρήνη της Αυγούστας",
+      "Ειρήνη της Βεστφαλίας"
+    ],
+    "a": 3,
+    "h": "",
+    "r": "Οι συμφωνίες της Βεστφαλίας υπογράφηκαν το 1648.",
+    "img": "",
+    "category": "history",
+    "difficulty": 4,
+    "difficultyBasis": "editorial-estimate",
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "qc-gk-004",
+    "q": "Ποιος συνέθεσε την όπερα Βότσεκ (Wozzeck);",
+    "o": [
+      "Άλμπαν Μπεργκ",
+      "Άρνολντ Σένμπεργκ",
+      "Άντον Βέμπερν",
+      "Ρίχαρντ Στράους"
+    ],
+    "a": 0,
+    "h": "",
+    "r": "Ο Βότσεκ είναι όπερα του Άλμπαν Μπεργκ.",
+    "img": "",
+    "category": "music",
+    "difficulty": 4,
+    "difficultyBasis": "editorial-estimate",
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "qc-gk-005",
+    "q": "Ποιος σκηνοθέτησε την ταινία Ρασομόν (1950);",
+    "o": [
+      "Γιασουτζίρο Όζου",
+      "Ακίρα Κουροσάβα",
+      "Κέντζι Μιζογκούτσι",
+      "Μασάκι Κομπαγιάσι"
+    ],
+    "a": 1,
+    "h": "",
+    "r": "Η ταινία Ρασομόν σκηνοθετήθηκε από τον Ακίρα Κουροσάβα.",
+    "img": "",
+    "category": "cinema",
+    "difficulty": 4,
+    "difficultyBasis": "editorial-estimate",
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "qc-gk-006",
+    "q": "Πόσα αγωνίσματα περιλαμβάνει το δέκαθλο;",
+    "o": [
+      "8",
+      "12",
+      "10",
+      "7"
+    ],
+    "a": 2,
+    "h": "",
+    "r": "Το δέκαθλο περιλαμβάνει δέκα αγωνίσματα.",
+    "img": "",
+    "category": "sports",
+    "difficulty": 3,
+    "difficultyBasis": "editorial-estimate",
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "qc-gk-007",
+    "q": "Ποιος ζωγράφος δημιούργησε τις Δεσποινίδες της Αβινιόν;",
+    "o": [
+      "Ζορζ Μπρακ",
+      "Ανρί Ματίς",
+      "Χουάν Γκρις",
+      "Πάμπλο Πικάσο"
+    ],
+    "a": 3,
+    "h": "",
+    "r": "Το έργο είναι του Πάμπλο Πικάσο.",
+    "img": "",
+    "category": "arts",
+    "difficulty": 4,
+    "difficultyBasis": "editorial-estimate",
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "qc-gk-008",
+    "q": "Ποιος έγραψε το μυθιστόρημα Ο άνθρωπος χωρίς ιδιότητες;",
+    "o": [
+      "Ρόμπερτ Μούζιλ",
+      "Τόμας Μαν",
+      "Χέρμαν Έσσε",
+      "Φραντς Κάφκα"
+    ],
+    "a": 0,
+    "h": "",
+    "r": "Το μυθιστόρημα είναι του Ρόμπερτ Μούζιλ.",
+    "img": "",
+    "category": "literature",
+    "difficulty": 4,
+    "difficultyBasis": "editorial-estimate",
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   }
 ];

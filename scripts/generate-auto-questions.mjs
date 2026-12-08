@@ -301,15 +301,24 @@ function normalizeQuestionAssetPath(imgPath) {
   return String(imgPath || '').replace(/^assets\/images\/questions\//, '');
 }
 
-// Preserve curated questions. New assets and bank entries require editorial review.
+// Only explicitly reviewed bank entries may enter the curated pool.
 const previous = readPreviousAutoQuestions();
 if (!previous.length) throw new Error('Missing curated question bank');
+const bank = JSON.parse(fs.readFileSync(generalBankPath,'utf8'));
 const ids = new Set(), concepts = new Set();
-const generatedQuestions = previous.filter(q => {
-  if (!q.id || !Array.isArray(q.o) || q.o.length !== 4 || !Number.isInteger(q.a) || q.a < 0 || q.a > 3) throw new Error('Invalid question: '+q.id);
+const generatedQuestions = [];
+function admit(q) {
+  if (!q.id || !q.q || !Array.isArray(q.o) || q.o.length !== 4 || new Set(q.o).size !== 4 || !Number.isInteger(q.a) || q.a < 0 || q.a > 3 || q.o.some(o => /^Επιλογή\s/.test(o))) throw new Error('Invalid question: '+q.id);
   const key = (q.img ? q.id.split('/')[0] : q.q.trim().toLowerCase())+'|'+q.o[q.a].normalize('NFC').toLowerCase();
   if (ids.has(q.id) || concepts.has(key)) return false;
-  ids.add(q.id); concepts.add(key); return true;
-});
-fs.writeFileSync(outputPath, 'window.QUIZ12_AUTO_QUESTIONS = '+JSON.stringify(generatedQuestions,null,2)+';\n','utf8');
-console.log('Preserved '+generatedQuestions.length+' curated questions; automatic admission paused pending review.');
+  ids.add(q.id); concepts.add(key); generatedQuestions.push(q); return true;
+}
+for (const q of previous) admit(q);
+let added = 0;
+for (const q of bank) {
+  if (added >= RUN_GENERAL_COUNT) break;
+  if (q.reviewStatus !== 'verified' || !q.source || !q.verifiedAt || !q.category || !Number.isInteger(q.difficulty) || q.difficulty < 1 || q.difficulty > 5) continue;
+  if (admit({...q,img:q.img || ''})) added++;
+}
+fs.writeFileSync(outputPath,'window.QUIZ12_AUTO_QUESTIONS = '+JSON.stringify(generatedQuestions,null,2)+';\n','utf8');
+console.log('Preserved curated questions; admitted '+added+' reviewed entries.');

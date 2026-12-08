@@ -301,52 +301,15 @@ function normalizeQuestionAssetPath(imgPath) {
   return String(imgPath || '').replace(/^assets\/images\/questions\//, '');
 }
 
-const generalBank = JSON.parse(fs.readFileSync(generalBankPath, 'utf8'));
-const state = {
-  ...DEFAULT_STATE,
-  ...(JSON.parse(fs.readFileSync(statePath, 'utf8')))
-};
-
-const currentAssets = listImageAssets(userImageRoot);
-const currentAssetSet = new Set(currentAssets.map(item => item.relativePath));
-const currentAssetSignature = [...currentAssetSet].sort().join('|');
-const previousAutoQuestions = readPreviousAutoQuestions();
-
-const preservedImageQuestions = previousAutoQuestions.filter(item => {
-  if (!item?.img) return false;
-  return currentAssetSet.has(normalizeQuestionAssetPath(item.img));
+// Preserve curated questions. New assets and bank entries require editorial review.
+const previous = readPreviousAutoQuestions();
+if (!previous.length) throw new Error('Missing curated question bank');
+const ids = new Set(), concepts = new Set();
+const generatedQuestions = previous.filter(q => {
+  if (!q.id || !Array.isArray(q.o) || q.o.length !== 4 || !Number.isInteger(q.a) || q.a < 0 || q.a > 3) throw new Error('Invalid question: '+q.id);
+  const key = (q.img ? q.id.split('/')[0] : q.q.trim().toLowerCase())+'|'+q.o[q.a].normalize('NFC').toLowerCase();
+  if (ids.has(q.id) || concepts.has(key)) return false;
+  ids.add(q.id); concepts.add(key); return true;
 });
-
-const processedImageAssets = Array.isArray(state.processedImageAssets) ? state.processedImageAssets : [];
-const processedSet = new Set(processedImageAssets.filter(item => currentAssetSet.has(item)));
-
-const newImageEntries = currentAssets.filter(item => !processedSet.has(item.relativePath));
-const newImageQuestions = newImageEntries.flatMap(entry => buildImageQuestionsForEntry(entry, currentAssets));
-
-const generalSelection = rotate(generalBank, state.generalOffset || 0).slice(0, Math.min(RUN_GENERAL_COUNT, generalBank.length));
-const generatedQuestions = [...preservedImageQuestions, ...newImageQuestions];
-
-for (const entry of generalSelection) {
-  generatedQuestions.push({
-    id: entry.id,
-    q: entry.q,
-    o: entry.o,
-    a: entry.a,
-    h: entry.h,
-    r: entry.r,
-    img: ''
-  });
-}
-
-const fileBody = `window.QUIZ12_AUTO_QUESTIONS = ${JSON.stringify(generatedQuestions, null, 2)};\n`;
-fs.writeFileSync(outputPath, fileBody, 'utf8');
-
-state.generalOffset = generalBank.length
-  ? ((state.generalOffset || 0) + RUN_GENERAL_COUNT) % generalBank.length
-  : 0;
-state.assetImageSignature = currentAssetSignature;
-state.processedImageAssets = [...new Set([...processedSet, ...newImageEntries.map(item => item.relativePath)])].sort();
-state.lastGeneratedAt = new Date().toISOString();
-fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + '\n', 'utf8');
-
-console.log(`Generated ${generatedQuestions.length} auto questions (${newImageQuestions.length} new image questions).`);
+fs.writeFileSync(outputPath, 'window.QUIZ12_AUTO_QUESTIONS = '+JSON.stringify(generatedQuestions,null,2)+';\n','utf8');
+console.log('Preserved '+generatedQuestions.length+' curated questions; automatic admission paused pending review.');

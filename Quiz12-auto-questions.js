@@ -3,15 +3,20 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "id": "auto-img-cartoons/mouse-ears-1",
     "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
     "o": [
+      "Mickey Mouse",
       "Sonic",
       "Blue Hedgehog",
-      "Mickey Mouse",
       "Pikachu"
     ],
-    "a": 2,
+    "a": 0,
     "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
     "r": "Ο χαρακτήρας της εικόνας είναι ο/η Mickey Mouse.",
-    "img": "assets/images/questions/cartoons/mouse-ears.jpg"
+    "img": "assets/images/questions/cartoons/mouse-ears.jpg",
+    "category": "cartoons",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-animals/octopus-1",
@@ -25,35 +30,31 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 1,
     "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
     "r": "Η εικόνα δείχνει Χταπόδι.",
-    "img": "assets/images/questions/animals/Octopus.webp"
+    "img": "assets/images/questions/animals/Octopus.webp",
+    "category": "animals",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-animals/elephant-1",
     "q": "Ποιο ζώο φαίνεται στην εικόνα;",
     "o": [
-      "Ελέφαντας",
       "Χταπόδι",
       "Καμηλοπάρδαλη",
+      "Ελέφαντας",
       "Λιοντάρι"
     ],
-    "a": 0,
+    "a": 2,
     "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
     "r": "Η εικόνα δείχνει Ελέφαντας.",
-    "img": "assets/images/questions/animals/elephant.jpg"
-  },
-  {
-    "id": "auto-img-animals/elephant-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Πιγκουίνος",
-      "Καρχαρίας",
-      "Λύκος",
-      "Ελέφαντας"
-    ],
-    "a": 3,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Ελέφαντας.",
-    "img": "assets/images/questions/animals/elephant.svg"
+    "img": "assets/images/questions/animals/elephant.jpg",
+    "category": "animals",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-animals/giraffe-1",
@@ -67,231 +68,145 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 3,
     "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
     "r": "Η εικόνα δείχνει Καμηλοπάρδαλη.",
-    "img": "assets/images/questions/animals/giraffe.jpg"
-  },
-  {
-    "id": "auto-img-animals/giraffe-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Καμηλοπάρδαλη",
-      "Χταπόδι",
-      "Ελέφαντας",
-      "Λιοντάρι"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Καμηλοπάρδαλη.",
-    "img": "assets/images/questions/animals/giraffe.svg"
+    "img": "assets/images/questions/animals/giraffe.jpg",
+    "category": "animals",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-animals/lion-1",
     "q": "Ποιο ζώο φαίνεται στην εικόνα;",
     "o": [
-      "Κουκουβάγια",
       "Λιοντάρι",
+      "Κουκουβάγια",
       "Ελέφαντας",
       "Καμηλοπάρδαλη"
     ],
-    "a": 1,
+    "a": 0,
     "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
     "r": "Η εικόνα δείχνει Λιοντάρι.",
-    "img": "assets/images/questions/animals/lion.jpg"
+    "img": "assets/images/questions/animals/lion.jpg",
+    "category": "animals",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
-    "id": "auto-img-animals/lion-1",
+    "id": "auto-img-animals/owl-1",
     "q": "Ποιο ζώο φαίνεται στην εικόνα;",
     "o": [
-      "Κοάλα",
-      "Κροκόδειλος",
-      "Λιοντάρι",
-      "Τίγρη"
+      "Ελέφαντας",
+      "Κουκουβάγια",
+      "Αετός",
+      "Χταπόδι"
+    ],
+    "a": 1,
+    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
+    "r": "Η εικόνα δείχνει Κουκουβάγια.",
+    "img": "assets/images/questions/animals/owl.jpg",
+    "category": "animals",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "auto-img-animals/panda-1",
+    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
+    "o": [
+      "Ελέφαντας",
+      "Αετός",
+      "Πάντα",
+      "Χταπόδι"
     ],
     "a": 2,
     "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Λιοντάρι.",
-    "img": "assets/images/questions/animals/lion.svg"
+    "r": "Η εικόνα δείχνει Πάντα.",
+    "img": "assets/images/questions/animals/panda.jpg",
+    "category": "animals",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
-    "id": "auto-img-animals/octopus-1",
+    "id": "auto-img-animals/penguin-1",
     "q": "Ποιο ζώο φαίνεται στην εικόνα;",
     "o": [
-      "Κοάλα",
       "Κροκόδειλος",
       "Αετός",
-      "Χταπόδι"
+      "Κοάλα",
+      "Πιγκουίνος"
     ],
     "a": 3,
     "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Χταπόδι.",
-    "img": "assets/images/questions/animals/octopus.svg"
-  },
-  {
-    "id": "auto-img-animals/owl-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Ελέφαντας",
-      "Κουκουβάγια",
-      "Αετός",
-      "Χταπόδι"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Κουκουβάγια.",
-    "img": "assets/images/questions/animals/owl.jpg"
-  },
-  {
-    "id": "auto-img-animals/owl-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Κουκουβάγια",
-      "Λύκος",
-      "Λεοπάρδαλη",
-      "Τίγρη"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Κουκουβάγια.",
-    "img": "assets/images/questions/animals/owl.svg"
-  },
-  {
-    "id": "auto-img-animals/panda-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Ελέφαντας",
-      "Πάντα",
-      "Αετός",
-      "Χταπόδι"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Πάντα.",
-    "img": "assets/images/questions/animals/panda.jpg"
-  },
-  {
-    "id": "auto-img-animals/panda-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Λεοπάρδαλη",
-      "Τίγρη",
-      "Πάντα",
-      "Λύκος"
-    ],
-    "a": 2,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Πάντα.",
-    "img": "assets/images/questions/animals/panda.svg"
-  },
-  {
-    "id": "auto-img-animals/penguin-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Κροκόδειλος",
-      "Αετός",
-      "Πιγκουίνος",
-      "Κοάλα"
-    ],
-    "a": 2,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
     "r": "Η εικόνα δείχνει Πιγκουίνος.",
-    "img": "assets/images/questions/animals/penguin.jpeg"
-  },
-  {
-    "id": "auto-img-animals/penguin-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Πιγκουίνος",
-      "Καρχαρίας",
-      "Λύκος",
-      "Λεοπάρδαλη"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Πιγκουίνος.",
-    "img": "assets/images/questions/animals/penguin.svg"
+    "img": "assets/images/questions/animals/penguin.jpeg",
+    "category": "animals",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-animals/shark-1",
     "q": "Ποιο ζώο φαίνεται στην εικόνα;",
     "o": [
+      "Καρχαρίας",
       "Καμηλοπάρδαλη",
       "Λιοντάρι",
-      "Καρχαρίας",
       "Ελέφαντας"
     ],
-    "a": 2,
+    "a": 0,
     "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
     "r": "Η εικόνα δείχνει Καρχαρίας.",
-    "img": "assets/images/questions/animals/shark.jpg"
-  },
-  {
-    "id": "auto-img-animals/shark-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Πιγκουίνος",
-      "Λύκος",
-      "Λεοπάρδαλη",
-      "Καρχαρίας"
-    ],
-    "a": 3,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Καρχαρίας.",
-    "img": "assets/images/questions/animals/shark.svg"
+    "img": "assets/images/questions/animals/shark.jpg",
+    "category": "animals",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-cartoons/pikachu-1",
     "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
     "o": [
-      "Pikachu",
       "Scooby-Doo",
+      "Pikachu",
       "Donald Duck",
       "Patrick Star"
     ],
-    "a": 0,
+    "a": 1,
     "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
     "r": "Ο χαρακτήρας της εικόνας είναι ο/η Pikachu.",
-    "img": "assets/images/questions/cartoons/Pikachu.png"
+    "img": "assets/images/questions/cartoons/Pikachu.png",
+    "category": "cartoons",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-cartoons/sonic-1",
     "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
     "o": [
-      "Sonic",
       "Pikachu",
       "Blue Hedgehog",
-      "Mickey Mouse"
-    ],
-    "a": 0,
-    "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
-    "r": "Ο χαρακτήρας της εικόνας είναι ο/η Sonic.",
-    "img": "assets/images/questions/cartoons/Sonic.webp"
-  },
-  {
-    "id": "auto-img-cartoons/mouse-ears-1",
-    "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
-    "o": [
       "Sonic",
-      "Blue Hedgehog",
-      "Mickey Mouse",
-      "Pikachu"
+      "Mickey Mouse"
     ],
     "a": 2,
     "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
-    "r": "Ο χαρακτήρας της εικόνας είναι ο/η Mickey Mouse.",
-    "img": "assets/images/questions/cartoons/mouse-ears.jpg"
-  },
-  {
-    "id": "auto-img-cartoons/mouse-ears-1",
-    "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
-    "o": [
-      "Bugs Bunny",
-      "Mickey Mouse",
-      "SpongeBob SquarePants",
-      "Yellow Mouse"
-    ],
-    "a": 1,
-    "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
-    "r": "Ο χαρακτήρας της εικόνας είναι ο/η Mickey Mouse.",
-    "img": "assets/images/questions/cartoons/mouse-ears.svg"
+    "r": "Ο χαρακτήρας της εικόνας είναι ο/η Sonic.",
+    "img": "assets/images/questions/cartoons/Sonic.webp",
+    "category": "cartoons",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-cartoons/ogre-ears-1",
@@ -305,7 +220,12 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 3,
     "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
     "r": "Ο χαρακτήρας της εικόνας είναι ο/η Shrek.",
-    "img": "assets/images/questions/cartoons/ogre-ears.webp"
+    "img": "assets/images/questions/cartoons/ogre-ears.webp",
+    "category": "cartoons",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-cartoons/sponge-1",
@@ -319,21 +239,31 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 0,
     "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
     "r": "Ο χαρακτήρας της εικόνας είναι ο/η SpongeBob SquarePants.",
-    "img": "assets/images/questions/cartoons/sponge.webp"
+    "img": "assets/images/questions/cartoons/sponge.webp",
+    "category": "cartoons",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/flag-greece-1",
     "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
     "o": [
-      "Greece",
       "Germany",
+      "Greece",
       "Ιαπωνία",
       "Βραζιλία"
     ],
-    "a": 0,
+    "a": 1,
     "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Greece.",
-    "img": "assets/images/questions/flags/Flag-Greece.webp"
+    "img": "assets/images/questions/flags/Flag-Greece.webp",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/flag-of-germany-1",
@@ -347,91 +277,126 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 2,
     "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Germany.",
-    "img": "assets/images/questions/flags/Flag_of_Germany.svg.webp"
+    "img": "assets/images/questions/flags/Flag_of_Germany.svg.webp",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/flag-of-japan-1",
     "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
     "o": [
-      "Ιαπωνία",
       "Παλάου",
       "Λάος",
-      "Μπρουνέι"
+      "Μπρουνέι",
+      "Ιαπωνία"
     ],
-    "a": 0,
+    "a": 3,
     "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Ιαπωνία.",
-    "img": "assets/images/questions/flags/Flag_of_Japan.svg.png"
+    "img": "assets/images/questions/flags/Flag_of_Japan.svg.png",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/flag-of-japan-2",
     "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
     "o": [
+      "Τόκιο",
       "Μπραζίλια",
       "Παρίσι",
-      "Τόκιο",
       "Καμπέρα"
     ],
-    "a": 2,
+    "a": 0,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Ιαπωνία είναι η Τόκιο.",
-    "img": "assets/images/questions/flags/Flag_of_Japan.svg.png"
+    "img": "assets/images/questions/flags/Flag_of_Japan.svg.png",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/brazil-1",
     "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
     "o": [
       "Παλάου",
-      "Λάος",
       "Βραζιλία",
+      "Λάος",
       "Μπουτάν"
     ],
-    "a": 2,
+    "a": 1,
     "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Βραζιλία.",
-    "img": "assets/images/questions/flags/brazil.svg"
+    "img": "assets/images/questions/flags/brazil.svg",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/brazil-2",
     "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
     "o": [
-      "Μπραζίλια",
       "Τόκιο",
       "Ανταναναρίβο",
+      "Μπραζίλια",
       "Όσλο"
     ],
-    "a": 0,
+    "a": 2,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Βραζιλία είναι η Μπραζίλια.",
-    "img": "assets/images/questions/flags/brazil.svg"
+    "img": "assets/images/questions/flags/brazil.svg",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/brazilian-flag-waving-stockcake-1",
     "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
     "o": [
       "Σουρινάμ",
-      "Brazilian",
       "Λάος",
-      "Μπρουνέι"
+      "Μπρουνέι",
+      "Brazilian"
     ],
-    "a": 1,
+    "a": 3,
     "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Brazilian.",
-    "img": "assets/images/questions/flags/brazilian-flag-waving-stockcake.webp"
+    "img": "assets/images/questions/flags/brazilian-flag-waving-stockcake.webp",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/download-1",
     "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
     "o": [
+      "Γαλλία",
       "Σουρινάμ",
       "Κομόρες",
-      "Greece",
-      "Γαλλία"
+      "Greece"
     ],
-    "a": 3,
+    "a": 0,
     "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Γαλλία.",
-    "img": "assets/images/questions/flags/download.jpg"
+    "img": "assets/images/questions/flags/download.jpg",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/download-2",
@@ -445,147 +410,88 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 1,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Γαλλία είναι η Παρίσι.",
-    "img": "assets/images/questions/flags/download.jpg"
+    "img": "assets/images/questions/flags/download.jpg",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/france-1",
     "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
     "o": [
       "Κομόρες",
-      "France",
       "Μπρουνέι",
+      "France",
       "Σουρινάμ"
     ],
-    "a": 1,
+    "a": 2,
     "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια France.",
-    "img": "assets/images/questions/flags/france.svg"
-  },
-  {
-    "id": "auto-img-flags/germany-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Greece",
-      "Germany",
-      "Σουρινάμ",
-      "Κομόρες"
-    ],
-    "a": 1,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Germany.",
-    "img": "assets/images/questions/flags/germany.svg"
-  },
-  {
-    "id": "auto-img-flags/greece-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Βραζιλία",
-      "Brazilian",
-      "Γαλλία",
-      "Greece"
-    ],
-    "a": 3,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Greece.",
-    "img": "assets/images/questions/flags/greece.svg"
+    "img": "assets/images/questions/flags/france.svg",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-flags/italy-flag-wallpaper-1024x1024-1",
     "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
     "o": [
       "Λάος",
-      "Ιταλία",
       "Μπουτάν",
-      "Παλάου"
-    ],
-    "a": 1,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Ιταλία.",
-    "img": "assets/images/questions/flags/italy-flag-wallpaper_1024x1024.jpg"
-  },
-  {
-    "id": "auto-img-flags/italy-flag-wallpaper-1024x1024-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
-    "o": [
-      "Πρετόρια",
-      "Ρώμη",
-      "Ανταναναρίβο",
-      "Όσλο"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ιταλία είναι η Ρώμη.",
-    "img": "assets/images/questions/flags/italy-flag-wallpaper_1024x1024.jpg"
-  },
-  {
-    "id": "auto-img-flags/italy-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Greece",
-      "Germany",
-      "Ιαπωνία",
+      "Παλάου",
       "Ιταλία"
     ],
     "a": 3,
     "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Ιταλία.",
-    "img": "assets/images/questions/flags/italy.svg"
+    "img": "assets/images/questions/flags/italy-flag-wallpaper_1024x1024.jpg",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
-    "id": "auto-img-flags/italy-2",
+    "id": "auto-img-flags/italy-flag-wallpaper-1024x1024-2",
     "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
     "o": [
-      "Νέο Δελχί",
       "Ρώμη",
-      "Βερολίνο",
-      "Αθήνα"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ιταλία είναι η Ρώμη.",
-    "img": "assets/images/questions/flags/italy.svg"
-  },
-  {
-    "id": "auto-img-flags/japan-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Γαλλία",
-      "France",
-      "Ιαπωνία",
-      "Brazilian"
-    ],
-    "a": 2,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Ιαπωνία.",
-    "img": "assets/images/questions/flags/japan.svg"
-  },
-  {
-    "id": "auto-img-flags/japan-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
-    "o": [
-      "Τόκιο",
-      "Ρώμη",
+      "Πρετόρια",
       "Ανταναναρίβο",
       "Όσλο"
     ],
     "a": 0,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ιαπωνία είναι η Τόκιο.",
-    "img": "assets/images/questions/flags/japan.svg"
+    "r": "Η πρωτεύουσα της Ιταλία είναι η Ρώμη.",
+    "img": "assets/images/questions/flags/italy-flag-wallpaper_1024x1024.jpg",
+    "category": "flags",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/captain-america-shield-1",
     "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
     "o": [
       "Green Lantern",
-      "Shield Star",
       "Captain America Shield",
+      "Shield Star",
       "Thor"
     ],
-    "a": 2,
+    "a": 1,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Captain America Shield.",
-    "img": "assets/images/questions/heroes/Captain_America_Shield.jpg"
+    "img": "assets/images/questions/heroes/Captain_America_Shield.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/bat-emblem-1",
@@ -593,13 +499,18 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "o": [
       "Iron Man",
       "Superman",
-      "Wonder Woman",
-      "Batman"
+      "Batman",
+      "Wonder Woman"
     ],
-    "a": 3,
+    "a": 2,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Batman.",
-    "img": "assets/images/questions/heroes/bat-emblem.jpg"
+    "img": "assets/images/questions/heroes/bat-emblem.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/hammer-icon-1",
@@ -613,7 +524,12 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 3,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Thor.",
-    "img": "assets/images/questions/heroes/hammer-icon.jpg"
+    "img": "assets/images/questions/heroes/hammer-icon.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/lantern-ring-1",
@@ -627,105 +543,126 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 0,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Green Lantern.",
-    "img": "assets/images/questions/heroes/lantern-ring.jpg"
+    "img": "assets/images/questions/heroes/lantern-ring.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/shield-star-1",
     "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
     "o": [
-      "Shield Star",
       "Thor",
+      "Shield Star",
       "Green Lantern",
       "Spider-Man"
     ],
-    "a": 0,
+    "a": 1,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Shield Star.",
-    "img": "assets/images/questions/heroes/shield-star.svg"
+    "img": "assets/images/questions/heroes/shield-star.svg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/spider-emblem-1",
     "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
     "o": [
       "Wonder Woman",
-      "Spider-Man",
       "Iron Man",
+      "Spider-Man",
       "Superman"
     ],
-    "a": 1,
+    "a": 2,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Spider-Man.",
-    "img": "assets/images/questions/heroes/spider-emblem.jpg"
+    "img": "assets/images/questions/heroes/spider-emblem.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-logos/apple-bite-1",
     "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
     "o": [
-      "Apple",
       "Mercedes-Benz",
       "Netflix",
-      "Pepsi"
-    ],
-    "a": 0,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο Apple.",
-    "img": "assets/images/questions/logos/apple-bite.png"
-  },
-  {
-    "id": "auto-img-logos/arches-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "BMW",
-      "Apple",
-      "Instagram",
-      "McDonald's"
+      "Pepsi",
+      "Apple"
     ],
     "a": 3,
     "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο McDonald's.",
-    "img": "assets/images/questions/logos/arches.png"
+    "r": "Το συγκεκριμένο logo ανήκει στο Apple.",
+    "img": "assets/images/questions/logos/apple-bite.png",
+    "category": "logos",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-logos/arches-1",
     "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
     "o": [
       "McDonald's",
-      "Toyota",
-      "Spotify",
-      "Amazon"
+      "BMW",
+      "Apple",
+      "Instagram"
     ],
     "a": 0,
     "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
     "r": "Το συγκεκριμένο logo ανήκει στο McDonald's.",
-    "img": "assets/images/questions/logos/arches.svg"
+    "img": "assets/images/questions/logos/arches.png",
+    "category": "logos",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-logos/instagram-camera-1",
     "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
     "o": [
-      "Instagram",
       "Shell",
+      "Instagram",
       "BMW",
       "Apple"
     ],
-    "a": 0,
+    "a": 1,
     "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
     "r": "Το συγκεκριμένο logo ανήκει στο Instagram.",
-    "img": "assets/images/questions/logos/instagram-camera.svg"
+    "img": "assets/images/questions/logos/instagram-camera.svg",
+    "category": "logos",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-logos/mercedes-star-1",
     "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
     "o": [
-      "Mercedes-Benz",
       "Starbucks",
       "Nike",
+      "Mercedes-Benz",
       "Adidas"
     ],
-    "a": 0,
+    "a": 2,
     "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
     "r": "Το συγκεκριμένο logo ανήκει στο Mercedes-Benz.",
-    "img": "assets/images/questions/logos/mercedes-star.png"
+    "img": "assets/images/questions/logos/mercedes-star.png",
+    "category": "logos",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-logos/netflix-n-1",
@@ -739,35 +676,50 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 3,
     "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
     "r": "Το συγκεκριμένο logo ανήκει στο Netflix.",
-    "img": "assets/images/questions/logos/netflix-n.svg"
+    "img": "assets/images/questions/logos/netflix-n.svg",
+    "category": "logos",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-logos/pepsi-circle-1",
     "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
     "o": [
+      "Pepsi",
       "Apple",
       "McDonald's",
-      "Pepsi",
       "BMW"
     ],
-    "a": 2,
+    "a": 0,
     "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
     "r": "Το συγκεκριμένο logo ανήκει στο Pepsi.",
-    "img": "assets/images/questions/logos/pepsi-circle.webp"
+    "img": "assets/images/questions/logos/pepsi-circle.webp",
+    "category": "logos",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-logos/play-button-1",
     "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
     "o": [
       "Shell",
+      "YouTube",
       "BMW",
-      "Apple",
-      "YouTube"
+      "Apple"
     ],
-    "a": 3,
+    "a": 1,
     "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
     "r": "Το συγκεκριμένο logo ανήκει στο YouTube.",
-    "img": "assets/images/questions/logos/play-button.svg"
+    "img": "assets/images/questions/logos/play-button.svg",
+    "category": "logos",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-logos/rings-1",
@@ -775,13 +727,18 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "o": [
       "Shell",
       "BMW",
-      "Apple",
-      "Audi"
+      "Audi",
+      "Apple"
     ],
-    "a": 3,
+    "a": 2,
     "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
     "r": "Το συγκεκριμένο logo ανήκει στο Audi.",
-    "img": "assets/images/questions/logos/rings.svg"
+    "img": "assets/images/questions/logos/rings.svg",
+    "category": "logos",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-logos/starbucks-cup-1",
@@ -789,83 +746,75 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "o": [
       "McDonald's",
       "Instagram",
-      "Starbucks",
-      "Apple"
+      "Apple",
+      "Starbucks"
     ],
-    "a": 2,
+    "a": 3,
     "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
     "r": "Το συγκεκριμένο logo ανήκει στο Starbucks.",
-    "img": "assets/images/questions/logos/starbucks-cup.png"
+    "img": "assets/images/questions/logos/starbucks-cup.png",
+    "category": "logos",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-logos/swoosh-1",
     "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
     "o": [
-      "YouTube",
       "Nike",
+      "YouTube",
       "Netflix",
       "Pepsi"
     ],
-    "a": 1,
+    "a": 0,
     "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
     "r": "Το συγκεκριμένο logo ανήκει στο Nike.",
-    "img": "assets/images/questions/logos/swoosh.webp"
+    "img": "assets/images/questions/logos/swoosh.webp",
+    "category": "logos",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/argentina-map-1",
     "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
     "o": [
       "Νορβηγία",
+      "Αργεντινή",
       "Νότια Αφρική",
-      "Ηνωμένο Βασίλειο",
-      "Αργεντινή"
+      "Ηνωμένο Βασίλειο"
     ],
-    "a": 3,
+    "a": 1,
     "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Αργεντινή.",
-    "img": "assets/images/questions/maps/argentina-map.png"
+    "img": "assets/images/questions/maps/argentina-map.png",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/argentina-map-2",
     "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
     "o": [
       "Αθήνα",
-      "Μπουένος Άιρες",
       "Παρίσι",
-      "Βερολίνο"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Αργεντινή είναι η Μπουένος Άιρες.",
-    "img": "assets/images/questions/maps/argentina-map.png"
-  },
-  {
-    "id": "auto-img-maps/argentina-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Αργεντινή",
-      "Πορτογαλία",
-      "Ισλανδία",
-      "Νεπάλ"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Αργεντινή.",
-    "img": "assets/images/questions/maps/argentina-map.svg"
-  },
-  {
-    "id": "auto-img-maps/argentina-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Ρώμη",
-      "Τόκιο",
       "Μπουένος Άιρες",
-      "Νέο Δελχί"
+      "Βερολίνο"
     ],
     "a": 2,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Αργεντινή είναι η Μπουένος Άιρες.",
-    "img": "assets/images/questions/maps/argentina-map.svg"
+    "img": "assets/images/questions/maps/argentina-map.png",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/australia-map-1",
@@ -873,13 +822,18 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "o": [
       "Μαδαγασκάρη",
       "Νορβηγία",
-      "Αυστραλία",
-      "Ιαπωνία"
+      "Ιαπωνία",
+      "Αυστραλία"
     ],
-    "a": 2,
+    "a": 3,
     "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Αυστραλία.",
-    "img": "assets/images/questions/maps/australia-map.jpg"
+    "img": "assets/images/questions/maps/australia-map.jpg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/australia-map-2",
@@ -893,49 +847,31 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 0,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Αυστραλία είναι η Καμπέρα.",
-    "img": "assets/images/questions/maps/australia-map.jpg"
-  },
-  {
-    "id": "auto-img-maps/australia-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Νορβηγία",
-      "Αυστραλία",
-      "Ιαπωνία",
-      "Μαδαγασκάρη"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Αυστραλία.",
-    "img": "assets/images/questions/maps/australia-map.svg"
-  },
-  {
-    "id": "auto-img-maps/australia-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Ανταναναρίβο",
-      "Καμπέρα",
-      "Ρώμη",
-      "Τόκιο"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Αυστραλία είναι η Καμπέρα.",
-    "img": "assets/images/questions/maps/australia-map.svg"
+    "img": "assets/images/questions/maps/australia-map.jpg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/brazil-map-1",
     "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
     "o": [
-      "Βραζιλία",
       "Αυστραλία",
+      "Βραζιλία",
       "Ινδία",
       "Ιταλία"
     ],
-    "a": 0,
+    "a": 1,
     "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Βραζιλία.",
-    "img": "assets/images/questions/maps/brazil-map.jpg"
+    "img": "assets/images/questions/maps/brazil-map.jpg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/brazil-map-2",
@@ -949,105 +885,69 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 2,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Βραζιλία είναι η Μπραζίλια.",
-    "img": "assets/images/questions/maps/brazil-map.jpg"
+    "img": "assets/images/questions/maps/brazil-map.jpg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
-    "id": "auto-img-maps/brazil-map-1",
+    "id": "auto-img-maps/india-map-1",
     "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
     "o": [
+      "Αργεντινή",
       "Αυστραλία",
-      "Ινδία",
-      "Ιταλία",
-      "Βραζιλία"
+      "Βραζιλία",
+      "Ινδία"
     ],
     "a": 3,
     "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Βραζιλία.",
-    "img": "assets/images/questions/maps/brazil-map.svg"
-  },
-  {
-    "id": "auto-img-maps/brazil-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Παρίσι",
-      "Μπραζίλια",
-      "Μπουένος Άιρες",
-      "Καμπέρα"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Βραζιλία είναι η Μπραζίλια.",
-    "img": "assets/images/questions/maps/brazil-map.svg"
-  },
-  {
-    "id": "auto-img-maps/india-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Ινδία",
-      "Αργεντινή",
-      "Αυστραλία",
-      "Βραζιλία"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Ινδία.",
-    "img": "assets/images/questions/maps/india-map.svg"
+    "img": "assets/images/questions/maps/india-map.svg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/india-map-2",
     "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
     "o": [
+      "Νέο Δελχί",
       "Μπουένος Άιρες",
       "Καμπέρα",
-      "Νέο Δελχί",
       "Λονδίνο"
-    ],
-    "a": 2,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ινδία είναι η Νέο Δελχί.",
-    "img": "assets/images/questions/maps/india-map.svg"
-  },
-  {
-    "id": "auto-img-maps/india-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Βραζιλία",
-      "Ιταλία",
-      "Ινδία",
-      "Αυστραλία"
-    ],
-    "a": 2,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Ινδία.",
-    "img": "assets/images/questions/maps/india-map.webp"
-  },
-  {
-    "id": "auto-img-maps/india-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Νέο Δελχί",
-      "Τόκιο",
-      "Ανταναναρίβο",
-      "Όσλο"
     ],
     "a": 0,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Ινδία είναι η Νέο Δελχί.",
-    "img": "assets/images/questions/maps/india-map.webp"
+    "img": "assets/images/questions/maps/india-map.svg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/italy-map-1",
     "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
     "o": [
-      "Ιταλία",
       "Νεπάλ",
+      "Ιταλία",
       "Βιετνάμ",
       "Μαρόκο"
     ],
-    "a": 0,
+    "a": 1,
     "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Ιταλία.",
-    "img": "assets/images/questions/maps/italy-map.svg"
+    "img": "assets/images/questions/maps/italy-map.svg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/italy-map-2",
@@ -1061,7 +961,12 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 2,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Ιταλία είναι η Ρώμη.",
-    "img": "assets/images/questions/maps/italy-map.svg"
+    "img": "assets/images/questions/maps/italy-map.svg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/japan-map-1",
@@ -1075,1253 +980,50 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 3,
     "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Ιαπωνία.",
-    "img": "assets/images/questions/maps/japan-map.svg"
+    "img": "assets/images/questions/maps/japan-map.svg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/japan-map-2",
     "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
     "o": [
+      "Τόκιο",
       "Μπουένος Άιρες",
       "Καμπέρα",
-      "Μπραζίλια",
-      "Τόκιο"
-    ],
-    "a": 3,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ιαπωνία είναι η Τόκιο.",
-    "img": "assets/images/questions/maps/japan-map.svg"
-  },
-  {
-    "id": "auto-img-maps/madagascar-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Μαδαγασκάρη",
-      "Αυστραλία",
-      "Βραζιλία",
-      "Ινδία"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Μαδαγασκάρη.",
-    "img": "assets/images/questions/maps/madagascar-map.png"
-  },
-  {
-    "id": "auto-img-maps/madagascar-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Νέο Δελχί",
-      "Ρώμη",
-      "Ανταναναρίβο",
-      "Αθήνα"
-    ],
-    "a": 2,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Μαδαγασκάρη είναι η Ανταναναρίβο.",
-    "img": "assets/images/questions/maps/madagascar-map.png"
-  },
-  {
-    "id": "auto-img-maps/madagascar-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Μαρόκο",
-      "Μαδαγασκάρη",
-      "Νεπάλ",
-      "Βιετνάμ"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Μαδαγασκάρη.",
-    "img": "assets/images/questions/maps/madagascar-map.svg"
-  },
-  {
-    "id": "auto-img-maps/madagascar-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Νέο Δελχί",
-      "Ανταναναρίβο",
-      "Βερολίνο",
-      "Αθήνα"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Μαδαγασκάρη είναι η Ανταναναρίβο.",
-    "img": "assets/images/questions/maps/madagascar-map.svg"
-  },
-  {
-    "id": "auto-img-maps/norway-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Ινδία",
-      "Ιταλία",
-      "Ιαπωνία",
-      "Νορβηγία"
-    ],
-    "a": 3,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Νορβηγία.",
-    "img": "assets/images/questions/maps/norway-map.svg"
-  },
-  {
-    "id": "auto-img-maps/norway-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Βερολίνο",
-      "Όσλο",
-      "Μπραζίλια",
-      "Παρίσι"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Νορβηγία είναι η Όσλο.",
-    "img": "assets/images/questions/maps/norway-map.svg"
-  },
-  {
-    "id": "auto-img-maps/south-africa-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Πορτογαλία",
-      "Νότια Αφρική",
-      "Ηνωμένο Βασίλειο",
-      "Χιλή"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Νότια Αφρική.",
-    "img": "assets/images/questions/maps/south-africa-map.svg"
-  },
-  {
-    "id": "auto-img-maps/south-africa-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Όσλο",
-      "Λονδίνο",
-      "Μπουένος Άιρες",
-      "Πρετόρια"
-    ],
-    "a": 3,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Νότια Αφρική είναι η Πρετόρια.",
-    "img": "assets/images/questions/maps/south-africa-map.svg"
-  },
-  {
-    "id": "auto-img-maps/uk-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Μαρόκο",
-      "Ηνωμένο Βασίλειο",
-      "Νεπάλ",
-      "Βιετνάμ"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Ηνωμένο Βασίλειο.",
-    "img": "assets/images/questions/maps/uk-map.webp"
-  },
-  {
-    "id": "auto-img-maps/uk-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Νέο Δελχί",
-      "Ρώμη",
-      "Τόκιο",
-      "Λονδίνο"
-    ],
-    "a": 3,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ηνωμένο Βασίλειο είναι η Λονδίνο.",
-    "img": "assets/images/questions/maps/uk-map.webp"
-  },
-  {
-    "id": "auto-img-animals/octopus-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Λύκος",
-      "Χταπόδι",
-      "Πιγκουίνος",
-      "Καρχαρίας"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Χταπόδι.",
-    "img": "assets/images/questions/animals/Octopus.webp"
-  },
-  {
-    "id": "auto-img-animals/elephant-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Ελέφαντας",
-      "Χταπόδι",
-      "Καμηλοπάρδαλη",
-      "Λιοντάρι"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Ελέφαντας.",
-    "img": "assets/images/questions/animals/elephant.jpg"
-  },
-  {
-    "id": "auto-img-animals/elephant-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Πιγκουίνος",
-      "Καρχαρίας",
-      "Λύκος",
-      "Ελέφαντας"
-    ],
-    "a": 3,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Ελέφαντας.",
-    "img": "assets/images/questions/animals/elephant.svg"
-  },
-  {
-    "id": "auto-img-animals/giraffe-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Λεοπάρδαλη",
-      "Τίγρη",
-      "Κοάλα",
-      "Καμηλοπάρδαλη"
-    ],
-    "a": 3,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Καμηλοπάρδαλη.",
-    "img": "assets/images/questions/animals/giraffe.jpg"
-  },
-  {
-    "id": "auto-img-animals/giraffe-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Καμηλοπάρδαλη",
-      "Χταπόδι",
-      "Ελέφαντας",
-      "Λιοντάρι"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Καμηλοπάρδαλη.",
-    "img": "assets/images/questions/animals/giraffe.svg"
-  },
-  {
-    "id": "auto-img-animals/lion-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Κουκουβάγια",
-      "Λιοντάρι",
-      "Ελέφαντας",
-      "Καμηλοπάρδαλη"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Λιοντάρι.",
-    "img": "assets/images/questions/animals/lion.jpg"
-  },
-  {
-    "id": "auto-img-animals/lion-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Κοάλα",
-      "Κροκόδειλος",
-      "Λιοντάρι",
-      "Τίγρη"
-    ],
-    "a": 2,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Λιοντάρι.",
-    "img": "assets/images/questions/animals/lion.svg"
-  },
-  {
-    "id": "auto-img-animals/octopus-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Κοάλα",
-      "Κροκόδειλος",
-      "Αετός",
-      "Χταπόδι"
-    ],
-    "a": 3,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Χταπόδι.",
-    "img": "assets/images/questions/animals/octopus.svg"
-  },
-  {
-    "id": "auto-img-animals/owl-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Ελέφαντας",
-      "Κουκουβάγια",
-      "Αετός",
-      "Χταπόδι"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Κουκουβάγια.",
-    "img": "assets/images/questions/animals/owl.jpg"
-  },
-  {
-    "id": "auto-img-animals/owl-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Κουκουβάγια",
-      "Λύκος",
-      "Λεοπάρδαλη",
-      "Τίγρη"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Κουκουβάγια.",
-    "img": "assets/images/questions/animals/owl.svg"
-  },
-  {
-    "id": "auto-img-animals/panda-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Ελέφαντας",
-      "Πάντα",
-      "Αετός",
-      "Χταπόδι"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Πάντα.",
-    "img": "assets/images/questions/animals/panda.jpg"
-  },
-  {
-    "id": "auto-img-animals/panda-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Λεοπάρδαλη",
-      "Τίγρη",
-      "Πάντα",
-      "Λύκος"
-    ],
-    "a": 2,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Πάντα.",
-    "img": "assets/images/questions/animals/panda.svg"
-  },
-  {
-    "id": "auto-img-animals/penguin-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Κροκόδειλος",
-      "Αετός",
-      "Πιγκουίνος",
-      "Κοάλα"
-    ],
-    "a": 2,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Πιγκουίνος.",
-    "img": "assets/images/questions/animals/penguin.jpeg"
-  },
-  {
-    "id": "auto-img-animals/penguin-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Πιγκουίνος",
-      "Καρχαρίας",
-      "Λύκος",
-      "Λεοπάρδαλη"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Πιγκουίνος.",
-    "img": "assets/images/questions/animals/penguin.svg"
-  },
-  {
-    "id": "auto-img-animals/shark-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Καμηλοπάρδαλη",
-      "Λιοντάρι",
-      "Καρχαρίας",
-      "Ελέφαντας"
-    ],
-    "a": 2,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Καρχαρίας.",
-    "img": "assets/images/questions/animals/shark.jpg"
-  },
-  {
-    "id": "auto-img-animals/shark-1",
-    "q": "Ποιο ζώο φαίνεται στην εικόνα;",
-    "o": [
-      "Πιγκουίνος",
-      "Λύκος",
-      "Λεοπάρδαλη",
-      "Καρχαρίας"
-    ],
-    "a": 3,
-    "h": "Παρατήρησε προσεκτικά τα χαρακτηριστικά του ζώου.",
-    "r": "Η εικόνα δείχνει Καρχαρίας.",
-    "img": "assets/images/questions/animals/shark.svg"
-  },
-  {
-    "id": "auto-img-cartoons/pikachu-1",
-    "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
-    "o": [
-      "Pikachu",
-      "Scooby-Doo",
-      "Donald Duck",
-      "Patrick Star"
-    ],
-    "a": 0,
-    "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
-    "r": "Ο χαρακτήρας της εικόνας είναι ο/η Pikachu.",
-    "img": "assets/images/questions/cartoons/Pikachu.png"
-  },
-  {
-    "id": "auto-img-cartoons/sonic-1",
-    "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
-    "o": [
-      "Sonic",
-      "Pikachu",
-      "Blue Hedgehog",
-      "Mickey Mouse"
-    ],
-    "a": 0,
-    "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
-    "r": "Ο χαρακτήρας της εικόνας είναι ο/η Sonic.",
-    "img": "assets/images/questions/cartoons/Sonic.webp"
-  },
-  {
-    "id": "auto-img-cartoons/mouse-ears-1",
-    "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
-    "o": [
-      "Sonic",
-      "Blue Hedgehog",
-      "Mickey Mouse",
-      "Pikachu"
-    ],
-    "a": 2,
-    "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
-    "r": "Ο χαρακτήρας της εικόνας είναι ο/η Mickey Mouse.",
-    "img": "assets/images/questions/cartoons/mouse-ears.jpg"
-  },
-  {
-    "id": "auto-img-cartoons/mouse-ears-1",
-    "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
-    "o": [
-      "Bugs Bunny",
-      "Mickey Mouse",
-      "SpongeBob SquarePants",
-      "Yellow Mouse"
-    ],
-    "a": 1,
-    "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
-    "r": "Ο χαρακτήρας της εικόνας είναι ο/η Mickey Mouse.",
-    "img": "assets/images/questions/cartoons/mouse-ears.svg"
-  },
-  {
-    "id": "auto-img-cartoons/ogre-ears-1",
-    "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
-    "o": [
-      "Scooby-Doo",
-      "Donald Duck",
-      "Patrick Star",
-      "Shrek"
-    ],
-    "a": 3,
-    "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
-    "r": "Ο χαρακτήρας της εικόνας είναι ο/η Shrek.",
-    "img": "assets/images/questions/cartoons/ogre-ears.webp"
-  },
-  {
-    "id": "auto-img-cartoons/sponge-1",
-    "q": "Ποιος χαρακτήρας κινουμένων σχεδίων φαίνεται στην εικόνα;",
-    "o": [
-      "SpongeBob SquarePants",
-      "Scooby-Doo",
-      "Donald Duck",
-      "Patrick Star"
-    ],
-    "a": 0,
-    "h": "Σκέψου ποιος χαρακτήρας συνδέεται πιο έντονα με αυτό το οπτικό στοιχείο.",
-    "r": "Ο χαρακτήρας της εικόνας είναι ο/η SpongeBob SquarePants.",
-    "img": "assets/images/questions/cartoons/sponge.webp"
-  },
-  {
-    "id": "auto-img-flags/flag-greece-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Greece",
-      "Germany",
-      "Ιαπωνία",
-      "Βραζιλία"
-    ],
-    "a": 0,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Greece.",
-    "img": "assets/images/questions/flags/Flag-Greece.webp"
-  },
-  {
-    "id": "auto-img-flags/flag-of-germany-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Μπρουνέι",
-      "Σουρινάμ",
-      "Germany",
-      "Λάος"
-    ],
-    "a": 2,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Germany.",
-    "img": "assets/images/questions/flags/Flag_of_Germany.svg.webp"
-  },
-  {
-    "id": "auto-img-flags/flag-of-japan-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Ιαπωνία",
-      "Παλάου",
-      "Λάος",
-      "Μπρουνέι"
-    ],
-    "a": 0,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Ιαπωνία.",
-    "img": "assets/images/questions/flags/Flag_of_Japan.svg.png"
-  },
-  {
-    "id": "auto-img-flags/flag-of-japan-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
-    "o": [
-      "Μπραζίλια",
-      "Παρίσι",
-      "Τόκιο",
-      "Καμπέρα"
-    ],
-    "a": 2,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ιαπωνία είναι η Τόκιο.",
-    "img": "assets/images/questions/flags/Flag_of_Japan.svg.png"
-  },
-  {
-    "id": "auto-img-flags/brazil-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Παλάου",
-      "Λάος",
-      "Βραζιλία",
-      "Μπουτάν"
-    ],
-    "a": 2,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Βραζιλία.",
-    "img": "assets/images/questions/flags/brazil.svg"
-  },
-  {
-    "id": "auto-img-flags/brazil-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
-    "o": [
-      "Μπραζίλια",
-      "Τόκιο",
-      "Ανταναναρίβο",
-      "Όσλο"
-    ],
-    "a": 0,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Βραζιλία είναι η Μπραζίλια.",
-    "img": "assets/images/questions/flags/brazil.svg"
-  },
-  {
-    "id": "auto-img-flags/brazilian-flag-waving-stockcake-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Σουρινάμ",
-      "Brazilian",
-      "Λάος",
-      "Μπρουνέι"
-    ],
-    "a": 1,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Brazilian.",
-    "img": "assets/images/questions/flags/brazilian-flag-waving-stockcake.webp"
-  },
-  {
-    "id": "auto-img-flags/download-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Σουρινάμ",
-      "Κομόρες",
-      "Greece",
-      "Γαλλία"
-    ],
-    "a": 3,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Γαλλία.",
-    "img": "assets/images/questions/flags/download.jpg"
-  },
-  {
-    "id": "auto-img-flags/download-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
-    "o": [
-      "Πρετόρια",
-      "Παρίσι",
-      "Ανταναναρίβο",
-      "Όσλο"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Γαλλία είναι η Παρίσι.",
-    "img": "assets/images/questions/flags/download.jpg"
-  },
-  {
-    "id": "auto-img-flags/france-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Κομόρες",
-      "France",
-      "Μπρουνέι",
-      "Σουρινάμ"
-    ],
-    "a": 1,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια France.",
-    "img": "assets/images/questions/flags/france.svg"
-  },
-  {
-    "id": "auto-img-flags/germany-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Greece",
-      "Germany",
-      "Σουρινάμ",
-      "Κομόρες"
-    ],
-    "a": 1,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Germany.",
-    "img": "assets/images/questions/flags/germany.svg"
-  },
-  {
-    "id": "auto-img-flags/greece-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Βραζιλία",
-      "Brazilian",
-      "Γαλλία",
-      "Greece"
-    ],
-    "a": 3,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Greece.",
-    "img": "assets/images/questions/flags/greece.svg"
-  },
-  {
-    "id": "auto-img-flags/italy-flag-wallpaper-1024x1024-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Λάος",
-      "Ιταλία",
-      "Μπουτάν",
-      "Παλάου"
-    ],
-    "a": 1,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Ιταλία.",
-    "img": "assets/images/questions/flags/italy-flag-wallpaper_1024x1024.jpg"
-  },
-  {
-    "id": "auto-img-flags/italy-flag-wallpaper-1024x1024-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
-    "o": [
-      "Πρετόρια",
-      "Ρώμη",
-      "Ανταναναρίβο",
-      "Όσλο"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ιταλία είναι η Ρώμη.",
-    "img": "assets/images/questions/flags/italy-flag-wallpaper_1024x1024.jpg"
-  },
-  {
-    "id": "auto-img-flags/italy-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Greece",
-      "Germany",
-      "Ιαπωνία",
-      "Ιταλία"
-    ],
-    "a": 3,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Ιταλία.",
-    "img": "assets/images/questions/flags/italy.svg"
-  },
-  {
-    "id": "auto-img-flags/italy-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
-    "o": [
-      "Νέο Δελχί",
-      "Ρώμη",
-      "Βερολίνο",
-      "Αθήνα"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ιταλία είναι η Ρώμη.",
-    "img": "assets/images/questions/flags/italy.svg"
-  },
-  {
-    "id": "auto-img-flags/japan-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
-    "o": [
-      "Γαλλία",
-      "France",
-      "Ιαπωνία",
-      "Brazilian"
-    ],
-    "a": 2,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Ιαπωνία.",
-    "img": "assets/images/questions/flags/japan.svg"
-  },
-  {
-    "id": "auto-img-flags/japan-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που αντιστοιχεί στη σημαία;",
-    "o": [
-      "Τόκιο",
-      "Ρώμη",
-      "Ανταναναρίβο",
-      "Όσλο"
-    ],
-    "a": 0,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ιαπωνία είναι η Τόκιο.",
-    "img": "assets/images/questions/flags/japan.svg"
-  },
-  {
-    "id": "auto-img-heroes/captain-america-shield-1",
-    "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
-    "o": [
-      "Green Lantern",
-      "Shield Star",
-      "Captain America Shield",
-      "Thor"
-    ],
-    "a": 2,
-    "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
-    "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Captain America Shield.",
-    "img": "assets/images/questions/heroes/Captain_America_Shield.jpg"
-  },
-  {
-    "id": "auto-img-heroes/bat-emblem-1",
-    "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
-    "o": [
-      "Iron Man",
-      "Superman",
-      "Wonder Woman",
-      "Batman"
-    ],
-    "a": 3,
-    "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
-    "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Batman.",
-    "img": "assets/images/questions/heroes/bat-emblem.jpg"
-  },
-  {
-    "id": "auto-img-heroes/hammer-icon-1",
-    "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
-    "o": [
-      "Wolverine",
-      "Captain America Shield",
-      "Batman",
-      "Thor"
-    ],
-    "a": 3,
-    "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
-    "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Thor.",
-    "img": "assets/images/questions/heroes/hammer-icon.jpg"
-  },
-  {
-    "id": "auto-img-heroes/lantern-ring-1",
-    "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
-    "o": [
-      "Green Lantern",
-      "Flash",
-      "Hulk",
-      "Wolverine"
-    ],
-    "a": 0,
-    "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
-    "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Green Lantern.",
-    "img": "assets/images/questions/heroes/lantern-ring.jpg"
-  },
-  {
-    "id": "auto-img-heroes/shield-star-1",
-    "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
-    "o": [
-      "Shield Star",
-      "Thor",
-      "Green Lantern",
-      "Spider-Man"
-    ],
-    "a": 0,
-    "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
-    "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Shield Star.",
-    "img": "assets/images/questions/heroes/shield-star.svg"
-  },
-  {
-    "id": "auto-img-heroes/spider-emblem-1",
-    "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
-    "o": [
-      "Wonder Woman",
-      "Spider-Man",
-      "Iron Man",
-      "Superman"
-    ],
-    "a": 1,
-    "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
-    "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Spider-Man.",
-    "img": "assets/images/questions/heroes/spider-emblem.jpg"
-  },
-  {
-    "id": "auto-img-logos/apple-bite-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "Apple",
-      "Mercedes-Benz",
-      "Netflix",
-      "Pepsi"
-    ],
-    "a": 0,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο Apple.",
-    "img": "assets/images/questions/logos/apple-bite.png"
-  },
-  {
-    "id": "auto-img-logos/arches-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "BMW",
-      "Apple",
-      "Instagram",
-      "McDonald's"
-    ],
-    "a": 3,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο McDonald's.",
-    "img": "assets/images/questions/logos/arches.png"
-  },
-  {
-    "id": "auto-img-logos/arches-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "McDonald's",
-      "Toyota",
-      "Spotify",
-      "Amazon"
-    ],
-    "a": 0,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο McDonald's.",
-    "img": "assets/images/questions/logos/arches.svg"
-  },
-  {
-    "id": "auto-img-logos/instagram-camera-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "Instagram",
-      "Shell",
-      "BMW",
-      "Apple"
-    ],
-    "a": 0,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο Instagram.",
-    "img": "assets/images/questions/logos/instagram-camera.svg"
-  },
-  {
-    "id": "auto-img-logos/mercedes-star-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "Mercedes-Benz",
-      "Starbucks",
-      "Nike",
-      "Adidas"
-    ],
-    "a": 0,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο Mercedes-Benz.",
-    "img": "assets/images/questions/logos/mercedes-star.png"
-  },
-  {
-    "id": "auto-img-logos/netflix-n-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "Nike",
-      "Adidas",
-      "Toyota",
-      "Netflix"
-    ],
-    "a": 3,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο Netflix.",
-    "img": "assets/images/questions/logos/netflix-n.svg"
-  },
-  {
-    "id": "auto-img-logos/pepsi-circle-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "Apple",
-      "McDonald's",
-      "Pepsi",
-      "BMW"
-    ],
-    "a": 2,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο Pepsi.",
-    "img": "assets/images/questions/logos/pepsi-circle.webp"
-  },
-  {
-    "id": "auto-img-logos/play-button-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "Shell",
-      "BMW",
-      "Apple",
-      "YouTube"
-    ],
-    "a": 3,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο YouTube.",
-    "img": "assets/images/questions/logos/play-button.svg"
-  },
-  {
-    "id": "auto-img-logos/rings-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "Shell",
-      "BMW",
-      "Apple",
-      "Audi"
-    ],
-    "a": 3,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο Audi.",
-    "img": "assets/images/questions/logos/rings.svg"
-  },
-  {
-    "id": "auto-img-logos/starbucks-cup-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "McDonald's",
-      "Instagram",
-      "Starbucks",
-      "Apple"
-    ],
-    "a": 2,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο Starbucks.",
-    "img": "assets/images/questions/logos/starbucks-cup.png"
-  },
-  {
-    "id": "auto-img-logos/swoosh-1",
-    "q": "Σε ποια εταιρεία ή brand ανήκει αυτό το logo;",
-    "o": [
-      "YouTube",
-      "Nike",
-      "Netflix",
-      "Pepsi"
-    ],
-    "a": 1,
-    "h": "Κοίτα το σχήμα και τη συνολική αισθητική του σήματος.",
-    "r": "Το συγκεκριμένο logo ανήκει στο Nike.",
-    "img": "assets/images/questions/logos/swoosh.webp"
-  },
-  {
-    "id": "auto-img-maps/argentina-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Νορβηγία",
-      "Νότια Αφρική",
-      "Ηνωμένο Βασίλειο",
-      "Αργεντινή"
-    ],
-    "a": 3,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Αργεντινή.",
-    "img": "assets/images/questions/maps/argentina-map.png"
-  },
-  {
-    "id": "auto-img-maps/argentina-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Αθήνα",
-      "Μπουένος Άιρες",
-      "Παρίσι",
-      "Βερολίνο"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Αργεντινή είναι η Μπουένος Άιρες.",
-    "img": "assets/images/questions/maps/argentina-map.png"
-  },
-  {
-    "id": "auto-img-maps/argentina-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Αργεντινή",
-      "Πορτογαλία",
-      "Ισλανδία",
-      "Νεπάλ"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Αργεντινή.",
-    "img": "assets/images/questions/maps/argentina-map.svg"
-  },
-  {
-    "id": "auto-img-maps/argentina-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Ρώμη",
-      "Τόκιο",
-      "Μπουένος Άιρες",
-      "Νέο Δελχί"
-    ],
-    "a": 2,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Αργεντινή είναι η Μπουένος Άιρες.",
-    "img": "assets/images/questions/maps/argentina-map.svg"
-  },
-  {
-    "id": "auto-img-maps/australia-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Μαδαγασκάρη",
-      "Νορβηγία",
-      "Αυστραλία",
-      "Ιαπωνία"
-    ],
-    "a": 2,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Αυστραλία.",
-    "img": "assets/images/questions/maps/australia-map.jpg"
-  },
-  {
-    "id": "auto-img-maps/australia-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Καμπέρα",
-      "Λονδίνο",
-      "Μπουένος Άιρες",
       "Μπραζίλια"
     ],
     "a": 0,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Αυστραλία είναι η Καμπέρα.",
-    "img": "assets/images/questions/maps/australia-map.jpg"
-  },
-  {
-    "id": "auto-img-maps/australia-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Νορβηγία",
-      "Αυστραλία",
-      "Ιαπωνία",
-      "Μαδαγασκάρη"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Αυστραλία.",
-    "img": "assets/images/questions/maps/australia-map.svg"
-  },
-  {
-    "id": "auto-img-maps/australia-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Ανταναναρίβο",
-      "Καμπέρα",
-      "Ρώμη",
-      "Τόκιο"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Αυστραλία είναι η Καμπέρα.",
-    "img": "assets/images/questions/maps/australia-map.svg"
-  },
-  {
-    "id": "auto-img-maps/brazil-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Βραζιλία",
-      "Αυστραλία",
-      "Ινδία",
-      "Ιταλία"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Βραζιλία.",
-    "img": "assets/images/questions/maps/brazil-map.jpg"
-  },
-  {
-    "id": "auto-img-maps/brazil-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Ανταναναρίβο",
-      "Όσλο",
-      "Μπραζίλια",
-      "Τόκιο"
-    ],
-    "a": 2,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Βραζιλία είναι η Μπραζίλια.",
-    "img": "assets/images/questions/maps/brazil-map.jpg"
-  },
-  {
-    "id": "auto-img-maps/brazil-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Αυστραλία",
-      "Ινδία",
-      "Ιταλία",
-      "Βραζιλία"
-    ],
-    "a": 3,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Βραζιλία.",
-    "img": "assets/images/questions/maps/brazil-map.svg"
-  },
-  {
-    "id": "auto-img-maps/brazil-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Παρίσι",
-      "Μπραζίλια",
-      "Μπουένος Άιρες",
-      "Καμπέρα"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Βραζιλία είναι η Μπραζίλια.",
-    "img": "assets/images/questions/maps/brazil-map.svg"
-  },
-  {
-    "id": "auto-img-maps/india-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Ινδία",
-      "Αργεντινή",
-      "Αυστραλία",
-      "Βραζιλία"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Ινδία.",
-    "img": "assets/images/questions/maps/india-map.svg"
-  },
-  {
-    "id": "auto-img-maps/india-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Μπουένος Άιρες",
-      "Καμπέρα",
-      "Νέο Δελχί",
-      "Λονδίνο"
-    ],
-    "a": 2,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ινδία είναι η Νέο Δελχί.",
-    "img": "assets/images/questions/maps/india-map.svg"
-  },
-  {
-    "id": "auto-img-maps/india-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Βραζιλία",
-      "Ιταλία",
-      "Ινδία",
-      "Αυστραλία"
-    ],
-    "a": 2,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Ινδία.",
-    "img": "assets/images/questions/maps/india-map.webp"
-  },
-  {
-    "id": "auto-img-maps/india-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Νέο Δελχί",
-      "Τόκιο",
-      "Ανταναναρίβο",
-      "Όσλο"
-    ],
-    "a": 0,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ινδία είναι η Νέο Δελχί.",
-    "img": "assets/images/questions/maps/india-map.webp"
-  },
-  {
-    "id": "auto-img-maps/italy-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Ιταλία",
-      "Νεπάλ",
-      "Βιετνάμ",
-      "Μαρόκο"
-    ],
-    "a": 0,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Ιταλία.",
-    "img": "assets/images/questions/maps/italy-map.svg"
-  },
-  {
-    "id": "auto-img-maps/italy-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Βερολίνο",
-      "Αθήνα",
-      "Ρώμη",
-      "Παρίσι"
-    ],
-    "a": 2,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Ιταλία είναι η Ρώμη.",
-    "img": "assets/images/questions/maps/italy-map.svg"
-  },
-  {
-    "id": "auto-img-maps/japan-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Μαδαγασκάρη",
-      "Νορβηγία",
-      "Νότια Αφρική",
-      "Ιαπωνία"
-    ],
-    "a": 3,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Ιαπωνία.",
-    "img": "assets/images/questions/maps/japan-map.svg"
-  },
-  {
-    "id": "auto-img-maps/japan-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Μπουένος Άιρες",
-      "Καμπέρα",
-      "Μπραζίλια",
-      "Τόκιο"
-    ],
-    "a": 3,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Ιαπωνία είναι η Τόκιο.",
-    "img": "assets/images/questions/maps/japan-map.svg"
+    "img": "assets/images/questions/maps/japan-map.svg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/madagascar-map-1",
     "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
     "o": [
-      "Μαδαγασκάρη",
       "Αυστραλία",
+      "Μαδαγασκάρη",
       "Βραζιλία",
       "Ινδία"
     ],
-    "a": 0,
+    "a": 1,
     "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Μαδαγασκάρη.",
-    "img": "assets/images/questions/maps/madagascar-map.png"
+    "img": "assets/images/questions/maps/madagascar-map.png",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/madagascar-map-2",
@@ -2335,35 +1037,12 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 2,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Μαδαγασκάρη είναι η Ανταναναρίβο.",
-    "img": "assets/images/questions/maps/madagascar-map.png"
-  },
-  {
-    "id": "auto-img-maps/madagascar-map-1",
-    "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
-    "o": [
-      "Μαρόκο",
-      "Μαδαγασκάρη",
-      "Νεπάλ",
-      "Βιετνάμ"
-    ],
-    "a": 1,
-    "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
-    "r": "Ο χάρτης αντιστοιχεί στη χώρα Μαδαγασκάρη.",
-    "img": "assets/images/questions/maps/madagascar-map.svg"
-  },
-  {
-    "id": "auto-img-maps/madagascar-map-2",
-    "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
-    "o": [
-      "Νέο Δελχί",
-      "Ανταναναρίβο",
-      "Βερολίνο",
-      "Αθήνα"
-    ],
-    "a": 1,
-    "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
-    "r": "Η πρωτεύουσα της Μαδαγασκάρη είναι η Ανταναναρίβο.",
-    "img": "assets/images/questions/maps/madagascar-map.svg"
+    "img": "assets/images/questions/maps/madagascar-map.png",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/norway-map-1",
@@ -2377,21 +1056,31 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 3,
     "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Νορβηγία.",
-    "img": "assets/images/questions/maps/norway-map.svg"
+    "img": "assets/images/questions/maps/norway-map.svg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/norway-map-2",
     "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
     "o": [
-      "Βερολίνο",
       "Όσλο",
+      "Βερολίνο",
       "Μπραζίλια",
       "Παρίσι"
     ],
-    "a": 1,
+    "a": 0,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Νορβηγία είναι η Όσλο.",
-    "img": "assets/images/questions/maps/norway-map.svg"
+    "img": "assets/images/questions/maps/norway-map.svg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/south-africa-map-1",
@@ -2405,7 +1094,12 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 1,
     "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Νότια Αφρική.",
-    "img": "assets/images/questions/maps/south-africa-map.svg"
+    "img": "assets/images/questions/maps/south-africa-map.svg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/south-africa-map-2",
@@ -2413,41 +1107,56 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "o": [
       "Όσλο",
       "Λονδίνο",
-      "Μπουένος Άιρες",
-      "Πρετόρια"
+      "Πρετόρια",
+      "Μπουένος Άιρες"
     ],
-    "a": 3,
+    "a": 2,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Νότια Αφρική είναι η Πρετόρια.",
-    "img": "assets/images/questions/maps/south-africa-map.svg"
+    "img": "assets/images/questions/maps/south-africa-map.svg",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/uk-map-1",
     "q": "Ποια χώρα απεικονίζεται στον χάρτη;",
     "o": [
       "Μαρόκο",
-      "Ηνωμένο Βασίλειο",
       "Νεπάλ",
-      "Βιετνάμ"
+      "Βιετνάμ",
+      "Ηνωμένο Βασίλειο"
     ],
-    "a": 1,
+    "a": 3,
     "h": "Παρατήρησε το περίγραμμα και τη γεωγραφική μορφή.",
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Ηνωμένο Βασίλειο.",
-    "img": "assets/images/questions/maps/uk-map.webp"
+    "img": "assets/images/questions/maps/uk-map.webp",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-maps/uk-map-2",
     "q": "Ποια είναι η πρωτεύουσα της χώρας που φαίνεται στον χάρτη;",
     "o": [
+      "Λονδίνο",
       "Νέο Δελχί",
       "Ρώμη",
-      "Τόκιο",
-      "Λονδίνο"
+      "Τόκιο"
     ],
-    "a": 3,
+    "a": 0,
     "h": "Σκέψου την επίσημη πρωτεύουσα της χώρας που αναγνωρίζεις.",
     "r": "Η πρωτεύουσα της Ηνωμένο Βασίλειο είναι η Λονδίνο.",
-    "img": "assets/images/questions/maps/uk-map.webp"
+    "img": "assets/images/questions/maps/uk-map.webp",
+    "category": "maps",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/black-panther-1",
@@ -2461,21 +1170,31 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 1,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Black Panther.",
-    "img": "assets/images/questions/heroes/black-panther.jpg"
+    "img": "assets/images/questions/heroes/black-panther.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/captain-marvel-1",
     "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
     "o": [
       "Superman",
-      "Captain Marvel",
       "Wonder Woman",
+      "Captain Marvel",
       "Iron Man"
     ],
-    "a": 1,
+    "a": 2,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Captain Marvel.",
-    "img": "assets/images/questions/heroes/captain-marvel.jpg"
+    "img": "assets/images/questions/heroes/captain-marvel.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/deadpool-1",
@@ -2489,21 +1208,31 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 3,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Deadpool.",
-    "img": "assets/images/questions/heroes/deadpool.jpg"
+    "img": "assets/images/questions/heroes/deadpool.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/doctor-fate-1",
     "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
     "o": [
-      "Superman",
       "Doctor Fate",
+      "Superman",
       "Wonder Woman",
       "Iron Man"
     ],
-    "a": 1,
+    "a": 0,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Doctor Fate.",
-    "img": "assets/images/questions/heroes/doctor-fate.jpg"
+    "img": "assets/images/questions/heroes/doctor-fate.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/doctor-manhattan-1",
@@ -2517,7 +1246,12 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 1,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Doctor Manhattan.",
-    "img": "assets/images/questions/heroes/doctor-manhattan.jpg"
+    "img": "assets/images/questions/heroes/doctor-manhattan.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/doctor-strange-1",
@@ -2525,97 +1259,132 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "o": [
       "Thor",
       "Jean Grey",
-      "Green Lantern",
-      "Doctor Strange"
+      "Doctor Strange",
+      "Green Lantern"
     ],
-    "a": 3,
+    "a": 2,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Doctor Strange.",
-    "img": "assets/images/questions/heroes/doctor-strange.jpg"
+    "img": "assets/images/questions/heroes/doctor-strange.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/jean-grey-1",
     "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
     "o": [
       "Doctor Manhattan",
-      "Jean Grey",
       "Deadpool",
-      "Doctor Fate"
+      "Doctor Fate",
+      "Jean Grey"
     ],
-    "a": 1,
+    "a": 3,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Jean Grey.",
-    "img": "assets/images/questions/heroes/jean-grey.jpg"
+    "img": "assets/images/questions/heroes/jean-grey.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/thanos-1",
     "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
     "o": [
+      "Thanos",
       "Hulk",
       "Wolverine",
-      "Thanos",
       "Flash"
     ],
-    "a": 2,
+    "a": 0,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Thanos.",
-    "img": "assets/images/questions/heroes/thanos.jpg"
+    "img": "assets/images/questions/heroes/thanos.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-heroes/wonder-woman-1",
     "q": "Ποιος ήρωας ή χαρακτήρας συνδέεται με αυτό το σύμβολο;",
     "o": [
       "Flash",
+      "Wonder Woman",
       "Hulk",
-      "Wolverine",
-      "Wonder Woman"
+      "Wolverine"
     ],
-    "a": 3,
+    "a": 1,
     "h": "Δώσε βάση στο έμβλημα ή στο αντικείμενο που φαίνεται.",
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Wonder Woman.",
-    "img": "assets/images/questions/heroes/wonder-woman.jpg"
+    "img": "assets/images/questions/heroes/wonder-woman.jpg",
+    "category": "heroes",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-img-landmarks/taj-mahal-1",
-    "q": "Ποια χώρα ή επικράτεια αντιστοιχεί σε αυτή τη σημαία;",
+    "q": "Ποιο μνημείο απεικονίζεται;",
     "o": [
-      "Taj Mahal",
-      "Επιλογή Δ",
-      "Επιλογή Α",
-      "Επιλογή Β"
+      "Μαυσωλείο του Χουμαγιούν",
+      "Κόκκινο Φρούριο του Δελχί",
+      "Ταζ Μαχάλ",
+      "Χάβα Μαχάλ"
     ],
-    "a": 0,
-    "h": "Εστίασε στα χρώματα, στα σύμβολα και στη διάταξη.",
-    "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Taj Mahal.",
-    "img": "assets/images/questions/landmarks/taj-mahal.jpg"
+    "a": 2,
+    "h": "Βρίσκεται στην Άγκρα της Ινδίας.",
+    "r": "Το Ταζ Μαχάλ είναι μαυσωλείο στην Άγκρα.",
+    "img": "assets/images/questions/landmarks/taj-mahal.jpg",
+    "category": "landmarks",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-061",
     "q": "Ποιο είναι το παράδοξο της Νότιας Αφρικής όσον αφορά τις πρωτεύουσές της;",
     "o": [
       "Δεν έχει καμία επίσημη",
-      "Έχει τρεις διαφορετικές",
       "Η πρωτεύουσα αλλάζει κάθε χρόνο",
-      "Πρωτεύουσα είναι το Γιοχάνεσμπουργκ"
+      "Πρωτεύουσα είναι το Γιοχάνεσμπουργκ",
+      "Έχει τρεις διαφορετικές"
     ],
-    "a": 1,
+    "a": 3,
     "h": "Μία είναι διοικητική, μία νομοθετική και μία δικαστική.",
     "r": "Η Νότια Αφρική έχει τρεις πρωτεύουσες.",
-    "img": ""
+    "img": "",
+    "category": "geography",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-062",
     "q": "Ποια πρωτεύουσα της Αφρικής φιλοξενεί την έδρα της Αφρικανικής Ένωσης και θεωρείται η «Διπλωματική Πρωτεύουσα» της ηπείρου;",
     "o": [
-      "Ναϊρόμπι",
       "Αντίς Αμπέμπα",
+      "Ναϊρόμπι",
       "Λάγος",
       "Ντακάρ"
     ],
-    "a": 1,
+    "a": 0,
     "h": "Το όνομά της σημαίνει «Νέο Λουλούδι».",
     "r": "Η Αντίς Αμπέμπα φιλοξενεί την έδρα της Αφρικανικής Ένωσης.",
-    "img": ""
+    "img": "",
+    "category": "geography",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-063",
@@ -2629,165 +1398,225 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 1,
     "h": "Θεωρείται μνημείο μοντέρνας πολεοδομίας και αρχιτεκτονικής.",
     "r": "Η πρωτεύουσα της Βραζιλίας είναι η Μπραζίλια.",
-    "img": ""
+    "img": "",
+    "category": "geography",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-064",
     "q": "Ποια είναι η ψηλότερη διοικητική πρωτεύουσα του κόσμου;",
     "o": [
       "Κίτο",
-      "Λα Πας",
       "Μπογκοτά",
+      "Λα Πας",
       "Ασουνσιόν"
     ],
-    "a": 1,
-    "h": "Η χώρα της έχει και δεύτερη συνταγματική πρωτεύουσα, τη Σούκρε.",
+    "a": 2,
+    "h": "Η Σούκρε είναι η συνταγματική πρωτεύουσα της χώρας.",
     "r": "Η Λα Πας είναι η ψηλότερη διοικητική πρωτεύουσα του κόσμου.",
-    "img": ""
+    "img": "",
+    "category": "geography",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-065",
     "q": "Ποιος αριθμός συμπληρώνει σωστά τη σειρά 2, 6, 7, 21, 22, ...;",
     "o": [
       "44",
-      "66",
       "23",
-      "46"
+      "46",
+      "66"
     ],
-    "a": 1,
+    "a": 3,
     "h": "Η σειρά εναλλάσσει πράξεις ×3 και +1.",
     "r": "Η σωστή συνέχεια είναι το 66.",
-    "img": ""
+    "img": "",
+    "category": "mathematics",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-066",
     "q": "Αν σήμερα είναι Τετάρτη, τι μέρα θα είναι σε 100 ημέρες;",
     "o": [
-      "Πέμπτη",
       "Παρασκευή",
+      "Πέμπτη",
       "Σάββατο",
       "Κυριακή"
     ],
-    "a": 1,
+    "a": 0,
     "h": "Υπολόγισε το 100 mod 7.",
     "r": "100 mod 7 = 2, άρα από Τετάρτη πηγαίνουμε στην Παρασκευή.",
-    "img": ""
+    "img": "",
+    "category": "mathematics",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-067",
     "q": "Ποιο από τα παρακάτω είναι μεγαλύτερο;",
     "o": [
-      "1/3",
       "0.333",
+      "1/3",
       "33%",
       "Όλα είναι ίσα"
     ],
-    "a": 0,
+    "a": 1,
     "h": "Το 1/3 έχει άπειρα τριάρια ως δεκαδική παράσταση.",
     "r": "Το 1/3 είναι ελαφρώς μεγαλύτερο από 0.333 και από το 33%.",
-    "img": ""
+    "img": "",
+    "category": "mathematics",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-068",
     "q": "Ένα ρολόι δείχνει 3:15. Ποια είναι η μικρότερη γωνία μεταξύ των δεικτών;",
     "o": [
       "0°",
-      "7.5°",
       "15°",
+      "7.5°",
       "30°"
     ],
-    "a": 1,
+    "a": 2,
     "h": "Ο ωροδείκτης έχει ήδη προχωρήσει πέρα από το 3.",
     "r": "Στις 3:15 η μικρότερη γωνία μεταξύ των δεικτών είναι 7.5°.",
-    "img": ""
+    "img": "",
+    "category": "mathematics",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-069",
     "q": "Αν ένα βιβλίο και ένα στυλό κοστίζουν συνολικά 1,10€ και το βιβλίο κοστίζει 1€ περισσότερο από το στυλό, πόσο κοστίζει το στυλό;",
     "o": [
       "0,10€",
-      "0,05€",
       "0,15€",
-      "0,01€"
+      "0,01€",
+      "0,05€"
     ],
-    "a": 1,
+    "a": 3,
     "h": "Θέσε το κόστος του στυλό ίσο με x και λύσε την εξίσωση.",
     "r": "Το στυλό κοστίζει 0,05€.",
-    "img": ""
+    "img": "",
+    "category": "mathematics",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-070",
     "q": "Ποια είναι η πρωτεύουσα του Καναδά;",
     "o": [
+      "Οτάβα",
       "Τορόντο",
       "Βανκούβερ",
-      "Οτάβα",
       "Μόντρεαλ"
     ],
-    "a": 2,
+    "a": 0,
     "h": "Δεν είναι ούτε η μεγαλύτερη ούτε η πιο διάσημη πόλη της χώρας.",
     "r": "Η πρωτεύουσα του Καναδά είναι η Οτάβα.",
-    "img": ""
+    "img": "",
+    "category": "geography",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-001",
-    "q": "Ποιο χημικό στοιχείο έχει το υψηλότερο σημείο τήξης από όλα τα καθαρά στοιχεία;",
+    "q": "Ποιο μέταλλο έχει το υψηλότερο σημείο τήξης σε ατμοσφαιρική πίεση;",
     "o": [
-      "Βολφράμιο",
       "Όσμιο",
+      "Βολφράμιο",
       "Άνθρακας",
       "Ρήνιο"
     ],
-    "a": 0,
+    "a": 1,
     "h": "Χρησιμοποιείται συχνά σε νήματα πυρακτώσεως και πολύ ανθεκτικά κράματα.",
-    "r": "Το βολφράμιο έχει το υψηλότερο σημείο τήξης από όλα τα καθαρά στοιχεία.",
-    "img": ""
+    "r": "Το βολφράμιο έχει το υψηλότερο σημείο τήξης μεταξύ των μετάλλων.",
+    "img": "",
+    "category": "science",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-002",
     "q": "Ποια είναι η μοναδική θάλασσα χωρίς φυσικές ακτές στον κόσμο;",
     "o": [
-      "Θάλασσα των Σαργασσών",
       "Νεκρά Θάλασσα",
       "Κασπία Θάλασσα",
+      "Θάλασσα των Σαργασσών",
       "Θάλασσα του Μαρμαρά"
     ],
-    "a": 0,
+    "a": 2,
     "h": "Οριοθετείται από ωκεάνια ρεύματα στον Ατλαντικό.",
     "r": "Η Θάλασσα των Σαργασσών είναι η μοναδική θάλασσα χωρίς φυσικές ακτές.",
-    "img": ""
+    "img": "",
+    "category": "geography",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-003",
     "q": "Ποιο λογοτεχνικό έργο αρχίζει με τη φράση «Call me Ishmael»;",
     "o": [
-      "Moby-Dick",
       "The Old Man and the Sea",
       "Treasure Island",
-      "Heart of Darkness"
+      "Heart of Darkness",
+      "Moby-Dick"
     ],
-    "a": 0,
+    "a": 3,
     "h": "Ο συγγραφέας του είναι ο Herman Melville.",
     "r": "Η φράση «Call me Ishmael» ανοίγει το Moby-Dick.",
-    "img": ""
+    "img": "",
+    "category": "literature",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-004",
-    "q": "Ποιο είναι το βαθύτερο γνωστό σπήλαιο της Γης;",
+    "q": "Ποιο από τα παρακάτω σπήλαια βρίσκεται στο Βιετνάμ;",
     "o": [
+      "Son Doong",
       "Veryovkina",
       "Mammoth Cave",
-      "Krubera",
-      "Son Doong"
+      "Krubera"
     ],
     "a": 0,
-    "h": "Βρίσκεται στην Αμπχαζία, στον Καύκασο.",
-    "r": "Το Veryovkina θεωρείται το βαθύτερο γνωστό σπήλαιο της Γης.",
-    "img": ""
+    "h": "Βρίσκεται στο εθνικό πάρκο Phong Nha–Ke Bang.",
+    "r": "Το Son Doong βρίσκεται στο Βιετνάμ.",
+    "img": "",
+    "category": "geography",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-005",
-    "q": "Ποιος μαθηματικός εισήγαγε τον συμβολισμό ∅ για το κενό σύνολο;",
+    "q": "Ποιο συλλογικό ψευδώνυμο μαθηματικών συνδέεται με την καθιέρωση του συμβόλου ∅;",
     "o": [
       "Αντρέ Βέιλ",
       "Νικολά Μπουρμπακί",
@@ -2795,9 +1624,14 @@ window.QUIZ12_AUTO_QUESTIONS = [
       "Ντέιβιντ Χίλμπερτ"
     ],
     "a": 1,
-    "h": "Δεν είναι πραγματικό πρόσωπο αλλά συλλογικό ψευδώνυμο.",
+    "h": "Πρόκειται για ομάδα μαθηματικών, όχι μεμονωμένο πρόσωπο.",
     "r": "Ο συμβολισμός ∅ διαδόθηκε από τη σχολή Nicolas Bourbaki.",
-    "img": ""
+    "img": "",
+    "category": "mathematics",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-006",
@@ -2811,62 +1645,87 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "a": 2,
     "h": "Σήμερα είναι η μεγαλύτερη πόλη της Τουρκίας.",
     "r": "Η πόλη που ήταν γνωστή ως Βυζάντιο είναι η μετέπειτα Κωνσταντινούπολη.",
-    "img": ""
+    "img": "",
+    "category": "history",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-007",
     "q": "Ποια επιστήμη ασχολείται με τη χρονολόγηση μέσω δακτυλίων κορμών δέντρων;",
     "o": [
-      "Δενδροχρονολογία",
       "Παλυνολογία",
       "Κρυολογία",
-      "Στρωματογραφία"
+      "Στρωματογραφία",
+      "Δενδροχρονολογία"
     ],
-    "a": 0,
+    "a": 3,
     "h": "Χρησιμοποιείται συχνά και στην αρχαιολογία.",
     "r": "Η δενδροχρονολογία χρονολογεί γεγονότα μέσω των δακτυλίων των δέντρων.",
-    "img": ""
+    "img": "",
+    "category": "science",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-008",
     "q": "Ποιος ζωγράφος φιλοτέχνησε το τρίπτυχο «Ο Κήπος των Επίγειων Απολαύσεων»;",
     "o": [
-      "Πίτερ Μπρίγκελ",
       "Ιερώνυμος Μπος",
+      "Πίτερ Μπρίγκελ",
       "Ρέμπραντ",
       "Ελ Γκρέκο"
     ],
-    "a": 1,
+    "a": 0,
     "h": "Ολλανδός, διάσημος για παράξενες και συμβολικές σκηνές.",
     "r": "Το έργο «Ο Κήπος των Επίγειων Απολαύσεων» είναι του Ιερώνυμου Μπος.",
-    "img": ""
+    "img": "",
+    "category": "arts",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-009",
     "q": "Ποιο μέταλλο είναι υγρό σε θερμοκρασία δωματίου και έχει χημικό σύμβολο Hg;",
     "o": [
       "Γάλλιο",
-      "Κάδμιο",
       "Υδράργυρος",
+      "Κάδμιο",
       "Βισμούθιο"
     ],
-    "a": 2,
+    "a": 1,
     "h": "Ήταν κοινό σε παλιά θερμόμετρα.",
     "r": "Το μέταλλο αυτό είναι ο υδράργυρος.",
-    "img": ""
+    "img": "",
+    "category": "science",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   },
   {
     "id": "auto-gk-010",
     "q": "Ποιο κράτος έχει την πόλη Ντοντόμα ως επίσημη πρωτεύουσα, παρότι η μεγαλύτερη πόλη του είναι το Νταρ ες Σαλάαμ;",
     "o": [
       "Κένυα",
-      "Τανζανία",
       "Ουγκάντα",
+      "Τανζανία",
       "Ζάμπια"
     ],
-    "a": 1,
+    "a": 2,
     "h": "Βρίσκεται στην Ανατολική Αφρική.",
     "r": "Η χώρα με πρωτεύουσα τη Ντοντόμα είναι η Τανζανία.",
-    "img": ""
+    "img": "",
+    "category": "geography",
+    "difficulty": null,
+    "source": null,
+    "verifiedAt": null,
+    "reviewStatus": "pending"
   }
 ];

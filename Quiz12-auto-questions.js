@@ -13,10 +13,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χαρακτήρας της εικόνας είναι ο/η Mickey Mouse.",
     "img": "assets/images/questions/cartoons/mouse-ears.jpg",
     "category": "cartoons",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-animals/octopus-1",
@@ -32,10 +33,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η εικόνα δείχνει Χταπόδι.",
     "img": "assets/images/questions/animals/Octopus.webp",
     "category": "animals",
-    "difficulty": null,
+    "difficulty": 1,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-animals/elephant-1",
@@ -51,10 +53,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η εικόνα δείχνει Ελέφαντας.",
     "img": "assets/images/questions/animals/elephant.jpg",
     "category": "animals",
-    "difficulty": null,
+    "difficulty": 1,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-animals/giraffe-1",
@@ -70,10 +73,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η εικόνα δείχνει Καμηλοπάρδαλη.",
     "img": "assets/images/questions/animals/giraffe.jpg",
     "category": "animals",
-    "difficulty": null,
+    "difficulty": 1,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-animals/lion-1",
@@ -89,10 +93,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η εικόνα δείχνει Λιοντάρι.",
     "img": "assets/images/questions/animals/lion.jpg",
     "category": "animals",
-    "difficulty": null,
+    "difficulty": 1,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-animals/owl-1",
@@ -108,10 +113,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η εικόνα δείχνει Κουκουβάγια.",
     "img": "assets/images/questions/animals/owl.jpg",
     "category": "animals",
-    "difficulty": null,
+    "difficulty": 1,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-animals/panda-1",
@@ -127,10 +133,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η εικόνα δείχνει Πάντα.",
     "img": "assets/images/questions/animals/panda.jpg",
     "category": "animals",
-    "difficulty": null,
+    "difficulty": 1,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-animals/penguin-1",
@@ -146,10 +153,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η εικόνα δείχνει Πιγκουίνος.",
     "img": "assets/images/questions/animals/penguin.jpeg",
     "category": "animals",
-    "difficulty": null,
+    "difficulty": 1,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-animals/shark-1",
@@ -165,10 +173,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η εικόνα δείχνει Καρχαρίας.",
     "img": "assets/images/questions/animals/shark.jpg",
     "category": "animals",
-    "difficulty": null,
+    "difficulty": 1,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-cartoons/pikachu-1",
@@ -184,10 +193,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χαρακτήρας της εικόνας είναι ο/η Pikachu.",
     "img": "assets/images/questions/cartoons/Pikachu.png",
     "category": "cartoons",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-cartoons/sonic-1",
@@ -203,10 +213,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χαρακτήρας της εικόνας είναι ο/η Sonic.",
     "img": "assets/images/questions/cartoons/Sonic.webp",
     "category": "cartoons",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-cartoons/ogre-ears-1",
@@ -222,10 +233,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χαρακτήρας της εικόνας είναι ο/η Shrek.",
     "img": "assets/images/questions/cartoons/ogre-ears.webp",
     "category": "cartoons",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-cartoons/sponge-1",
@@ -241,10 +253,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χαρακτήρας της εικόνας είναι ο/η SpongeBob SquarePants.",
     "img": "assets/images/questions/cartoons/sponge.webp",
     "category": "cartoons",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/flag-greece-1",
@@ -260,10 +273,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Greece.",
     "img": "assets/images/questions/flags/Flag-Greece.webp",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/flag-of-germany-1",
@@ -279,10 +293,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Germany.",
     "img": "assets/images/questions/flags/Flag_of_Germany.svg.webp",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/flag-of-japan-1",
@@ -298,10 +313,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Ιαπωνία.",
     "img": "assets/images/questions/flags/Flag_of_Japan.svg.png",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/flag-of-japan-2",
@@ -317,10 +333,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Ιαπωνία είναι η Τόκιο.",
     "img": "assets/images/questions/flags/Flag_of_Japan.svg.png",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/brazil-1",
@@ -336,10 +353,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Βραζιλία.",
     "img": "assets/images/questions/flags/brazil.svg",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/brazil-2",
@@ -355,10 +373,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Βραζιλία είναι η Μπραζίλια.",
     "img": "assets/images/questions/flags/brazil.svg",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/brazilian-flag-waving-stockcake-1",
@@ -374,10 +393,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Brazilian.",
     "img": "assets/images/questions/flags/brazilian-flag-waving-stockcake.webp",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/download-1",
@@ -393,10 +413,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Γαλλία.",
     "img": "assets/images/questions/flags/download.jpg",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/download-2",
@@ -412,10 +433,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Γαλλία είναι η Παρίσι.",
     "img": "assets/images/questions/flags/download.jpg",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/france-1",
@@ -431,10 +453,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια France.",
     "img": "assets/images/questions/flags/france.svg",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/italy-flag-wallpaper-1024x1024-1",
@@ -450,10 +473,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η σημαία ανήκει στη χώρα ή επικράτεια Ιταλία.",
     "img": "assets/images/questions/flags/italy-flag-wallpaper_1024x1024.jpg",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-flags/italy-flag-wallpaper-1024x1024-2",
@@ -469,10 +493,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Ιταλία είναι η Ρώμη.",
     "img": "assets/images/questions/flags/italy-flag-wallpaper_1024x1024.jpg",
     "category": "flags",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/captain-america-shield-1",
@@ -488,10 +513,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Captain America Shield.",
     "img": "assets/images/questions/heroes/Captain_America_Shield.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/bat-emblem-1",
@@ -507,10 +533,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Batman.",
     "img": "assets/images/questions/heroes/bat-emblem.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/hammer-icon-1",
@@ -526,10 +553,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Thor.",
     "img": "assets/images/questions/heroes/hammer-icon.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/lantern-ring-1",
@@ -545,10 +573,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Green Lantern.",
     "img": "assets/images/questions/heroes/lantern-ring.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/shield-star-1",
@@ -564,10 +593,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Shield Star.",
     "img": "assets/images/questions/heroes/shield-star.svg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/spider-emblem-1",
@@ -583,10 +613,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Spider-Man.",
     "img": "assets/images/questions/heroes/spider-emblem.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-logos/apple-bite-1",
@@ -602,10 +633,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το συγκεκριμένο logo ανήκει στο Apple.",
     "img": "assets/images/questions/logos/apple-bite.png",
     "category": "logos",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-logos/arches-1",
@@ -621,10 +653,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το συγκεκριμένο logo ανήκει στο McDonald's.",
     "img": "assets/images/questions/logos/arches.png",
     "category": "logos",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-logos/instagram-camera-1",
@@ -640,10 +673,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το συγκεκριμένο logo ανήκει στο Instagram.",
     "img": "assets/images/questions/logos/instagram-camera.svg",
     "category": "logos",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-logos/mercedes-star-1",
@@ -659,10 +693,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το συγκεκριμένο logo ανήκει στο Mercedes-Benz.",
     "img": "assets/images/questions/logos/mercedes-star.png",
     "category": "logos",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-logos/netflix-n-1",
@@ -678,10 +713,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το συγκεκριμένο logo ανήκει στο Netflix.",
     "img": "assets/images/questions/logos/netflix-n.svg",
     "category": "logos",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-logos/pepsi-circle-1",
@@ -697,10 +733,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το συγκεκριμένο logo ανήκει στο Pepsi.",
     "img": "assets/images/questions/logos/pepsi-circle.webp",
     "category": "logos",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-logos/play-button-1",
@@ -716,10 +753,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το συγκεκριμένο logo ανήκει στο YouTube.",
     "img": "assets/images/questions/logos/play-button.svg",
     "category": "logos",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-logos/rings-1",
@@ -735,10 +773,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το συγκεκριμένο logo ανήκει στο Audi.",
     "img": "assets/images/questions/logos/rings.svg",
     "category": "logos",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-logos/starbucks-cup-1",
@@ -754,10 +793,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το συγκεκριμένο logo ανήκει στο Starbucks.",
     "img": "assets/images/questions/logos/starbucks-cup.png",
     "category": "logos",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-logos/swoosh-1",
@@ -773,10 +813,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το συγκεκριμένο logo ανήκει στο Nike.",
     "img": "assets/images/questions/logos/swoosh.webp",
     "category": "logos",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/argentina-map-1",
@@ -792,10 +833,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Αργεντινή.",
     "img": "assets/images/questions/maps/argentina-map.png",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/argentina-map-2",
@@ -811,10 +853,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Αργεντινή είναι η Μπουένος Άιρες.",
     "img": "assets/images/questions/maps/argentina-map.png",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/australia-map-1",
@@ -830,10 +873,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Αυστραλία.",
     "img": "assets/images/questions/maps/australia-map.jpg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/australia-map-2",
@@ -849,10 +893,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Αυστραλία είναι η Καμπέρα.",
     "img": "assets/images/questions/maps/australia-map.jpg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/brazil-map-1",
@@ -868,10 +913,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Βραζιλία.",
     "img": "assets/images/questions/maps/brazil-map.jpg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/brazil-map-2",
@@ -887,10 +933,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Βραζιλία είναι η Μπραζίλια.",
     "img": "assets/images/questions/maps/brazil-map.jpg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/india-map-1",
@@ -906,10 +953,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Ινδία.",
     "img": "assets/images/questions/maps/india-map.svg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/india-map-2",
@@ -925,10 +973,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Ινδία είναι η Νέο Δελχί.",
     "img": "assets/images/questions/maps/india-map.svg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/italy-map-1",
@@ -944,10 +993,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Ιταλία.",
     "img": "assets/images/questions/maps/italy-map.svg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/italy-map-2",
@@ -963,10 +1013,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Ιταλία είναι η Ρώμη.",
     "img": "assets/images/questions/maps/italy-map.svg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/japan-map-1",
@@ -982,10 +1033,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Ιαπωνία.",
     "img": "assets/images/questions/maps/japan-map.svg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/japan-map-2",
@@ -1001,10 +1053,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Ιαπωνία είναι η Τόκιο.",
     "img": "assets/images/questions/maps/japan-map.svg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/madagascar-map-1",
@@ -1020,10 +1073,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Μαδαγασκάρη.",
     "img": "assets/images/questions/maps/madagascar-map.png",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/madagascar-map-2",
@@ -1039,10 +1093,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Μαδαγασκάρη είναι η Ανταναναρίβο.",
     "img": "assets/images/questions/maps/madagascar-map.png",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/norway-map-1",
@@ -1058,10 +1113,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Νορβηγία.",
     "img": "assets/images/questions/maps/norway-map.svg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/norway-map-2",
@@ -1077,10 +1133,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Νορβηγία είναι η Όσλο.",
     "img": "assets/images/questions/maps/norway-map.svg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/south-africa-map-1",
@@ -1096,10 +1153,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Νότια Αφρική.",
     "img": "assets/images/questions/maps/south-africa-map.svg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/south-africa-map-2",
@@ -1115,10 +1173,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Νότια Αφρική είναι η Πρετόρια.",
     "img": "assets/images/questions/maps/south-africa-map.svg",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/uk-map-1",
@@ -1134,10 +1193,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο χάρτης αντιστοιχεί στη χώρα Ηνωμένο Βασίλειο.",
     "img": "assets/images/questions/maps/uk-map.webp",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-maps/uk-map-2",
@@ -1153,10 +1213,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Ηνωμένο Βασίλειο είναι η Λονδίνο.",
     "img": "assets/images/questions/maps/uk-map.webp",
     "category": "maps",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/black-panther-1",
@@ -1172,10 +1233,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Black Panther.",
     "img": "assets/images/questions/heroes/black-panther.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/captain-marvel-1",
@@ -1191,10 +1253,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Captain Marvel.",
     "img": "assets/images/questions/heroes/captain-marvel.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/deadpool-1",
@@ -1210,10 +1273,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Deadpool.",
     "img": "assets/images/questions/heroes/deadpool.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/doctor-fate-1",
@@ -1229,10 +1293,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Doctor Fate.",
     "img": "assets/images/questions/heroes/doctor-fate.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/doctor-manhattan-1",
@@ -1248,10 +1313,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Doctor Manhattan.",
     "img": "assets/images/questions/heroes/doctor-manhattan.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/doctor-strange-1",
@@ -1267,10 +1333,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Doctor Strange.",
     "img": "assets/images/questions/heroes/doctor-strange.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/jean-grey-1",
@@ -1286,10 +1353,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Jean Grey.",
     "img": "assets/images/questions/heroes/jean-grey.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/thanos-1",
@@ -1305,10 +1373,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Thanos.",
     "img": "assets/images/questions/heroes/thanos.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-heroes/wonder-woman-1",
@@ -1324,10 +1393,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το σύμβολο ή αντικείμενο ανήκει στον/στην Wonder Woman.",
     "img": "assets/images/questions/heroes/wonder-woman.jpg",
     "category": "heroes",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-img-landmarks/taj-mahal-1",
@@ -1343,10 +1413,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το Ταζ Μαχάλ είναι μαυσωλείο στην Άγκρα.",
     "img": "assets/images/questions/landmarks/taj-mahal.jpg",
     "category": "landmarks",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-061",
@@ -1362,10 +1433,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η Νότια Αφρική έχει τρεις πρωτεύουσες.",
     "img": "",
     "category": "geography",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-062",
@@ -1381,10 +1453,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η Αντίς Αμπέμπα φιλοξενεί την έδρα της Αφρικανικής Ένωσης.",
     "img": "",
     "category": "geography",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-063",
@@ -1400,10 +1473,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα της Βραζιλίας είναι η Μπραζίλια.",
     "img": "",
     "category": "geography",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-064",
@@ -1419,10 +1493,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η Λα Πας είναι η ψηλότερη διοικητική πρωτεύουσα του κόσμου.",
     "img": "",
     "category": "geography",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-065",
@@ -1438,10 +1513,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η σωστή συνέχεια είναι το 66.",
     "img": "",
     "category": "mathematics",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-066",
@@ -1457,10 +1533,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "100 mod 7 = 2, άρα από Τετάρτη πηγαίνουμε στην Παρασκευή.",
     "img": "",
     "category": "mathematics",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-067",
@@ -1476,10 +1553,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το 1/3 είναι ελαφρώς μεγαλύτερο από 0.333 και από το 33%.",
     "img": "",
     "category": "mathematics",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-068",
@@ -1495,10 +1573,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Στις 3:15 η μικρότερη γωνία μεταξύ των δεικτών είναι 7.5°.",
     "img": "",
     "category": "mathematics",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-069",
@@ -1514,10 +1593,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το στυλό κοστίζει 0,05€.",
     "img": "",
     "category": "mathematics",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-070",
@@ -1533,10 +1613,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πρωτεύουσα του Καναδά είναι η Οτάβα.",
     "img": "",
     "category": "geography",
-    "difficulty": null,
+    "difficulty": 1,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-001",
@@ -1552,10 +1633,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το βολφράμιο έχει το υψηλότερο σημείο τήξης μεταξύ των μετάλλων.",
     "img": "",
     "category": "science",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-002",
@@ -1571,10 +1653,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η Θάλασσα των Σαργασσών είναι η μοναδική θάλασσα χωρίς φυσικές ακτές.",
     "img": "",
     "category": "geography",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-003",
@@ -1590,10 +1673,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η φράση «Call me Ishmael» ανοίγει το Moby-Dick.",
     "img": "",
     "category": "literature",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-004",
@@ -1609,10 +1693,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το Son Doong βρίσκεται στο Βιετνάμ.",
     "img": "",
     "category": "geography",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-005",
@@ -1628,10 +1713,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Ο συμβολισμός ∅ διαδόθηκε από τη σχολή Nicolas Bourbaki.",
     "img": "",
     "category": "mathematics",
-    "difficulty": null,
+    "difficulty": 4,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-006",
@@ -1647,10 +1733,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η πόλη που ήταν γνωστή ως Βυζάντιο είναι η μετέπειτα Κωνσταντινούπολη.",
     "img": "",
     "category": "history",
-    "difficulty": null,
+    "difficulty": 2,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-007",
@@ -1666,10 +1753,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η δενδροχρονολογία χρονολογεί γεγονότα μέσω των δακτυλίων των δέντρων.",
     "img": "",
     "category": "science",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-008",
@@ -1685,10 +1773,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το έργο «Ο Κήπος των Επίγειων Απολαύσεων» είναι του Ιερώνυμου Μπος.",
     "img": "",
     "category": "arts",
-    "difficulty": null,
+    "difficulty": 4,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-009",
@@ -1704,10 +1793,11 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Το μέταλλο αυτό είναι ο υδράργυρος.",
     "img": "",
     "category": "science",
-    "difficulty": null,
+    "difficulty": 1,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   },
   {
     "id": "auto-gk-010",
@@ -1723,9 +1813,10 @@ window.QUIZ12_AUTO_QUESTIONS = [
     "r": "Η χώρα με πρωτεύουσα τη Ντοντόμα είναι η Τανζανία.",
     "img": "",
     "category": "geography",
-    "difficulty": null,
+    "difficulty": 3,
     "source": null,
     "verifiedAt": null,
-    "reviewStatus": "pending"
+    "reviewStatus": "pending",
+    "difficultyBasis": "editorial-estimate"
   }
 ];

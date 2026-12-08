@@ -301,52 +301,24 @@ function normalizeQuestionAssetPath(imgPath) {
   return String(imgPath || '').replace(/^assets\/images\/questions\//, '');
 }
 
-const generalBank = JSON.parse(fs.readFileSync(generalBankPath, 'utf8'));
-const state = {
-  ...DEFAULT_STATE,
-  ...(JSON.parse(fs.readFileSync(statePath, 'utf8')))
-};
-
-const currentAssets = listImageAssets(userImageRoot);
-const currentAssetSet = new Set(currentAssets.map(item => item.relativePath));
-const currentAssetSignature = [...currentAssetSet].sort().join('|');
-const previousAutoQuestions = readPreviousAutoQuestions();
-
-const preservedImageQuestions = previousAutoQuestions.filter(item => {
-  if (!item?.img) return false;
-  return currentAssetSet.has(normalizeQuestionAssetPath(item.img));
-});
-
-const processedImageAssets = Array.isArray(state.processedImageAssets) ? state.processedImageAssets : [];
-const processedSet = new Set(processedImageAssets.filter(item => currentAssetSet.has(item)));
-
-const newImageEntries = currentAssets.filter(item => !processedSet.has(item.relativePath));
-const newImageQuestions = newImageEntries.flatMap(entry => buildImageQuestionsForEntry(entry, currentAssets));
-
-const generalSelection = rotate(generalBank, state.generalOffset || 0).slice(0, Math.min(RUN_GENERAL_COUNT, generalBank.length));
-const generatedQuestions = [...preservedImageQuestions, ...newImageQuestions];
-
-for (const entry of generalSelection) {
-  generatedQuestions.push({
-    id: entry.id,
-    q: entry.q,
-    o: entry.o,
-    a: entry.a,
-    h: entry.h,
-    r: entry.r,
-    img: ''
-  });
+// Only explicitly reviewed bank entries may enter the curated pool.
+const previous = readPreviousAutoQuestions();
+if (!previous.length) throw new Error('Missing curated question bank');
+const bank = JSON.parse(fs.readFileSync(generalBankPath,'utf8'));
+const ids = new Set(), concepts = new Set();
+const generatedQuestions = [];
+function admit(q) {
+  if (!q.id || !q.q || !Array.isArray(q.o) || q.o.length !== 4 || new Set(q.o).size !== 4 || !Number.isInteger(q.a) || q.a < 0 || q.a > 3 || q.o.some(o => /^Επιλογή\s/.test(o))) throw new Error('Invalid question: '+q.id);
+  const key = (q.img ? q.id.split('/')[0] : q.q.trim().toLowerCase())+'|'+q.o[q.a].normalize('NFC').toLowerCase();
+  if (ids.has(q.id) || concepts.has(key)) return false;
+  ids.add(q.id); concepts.add(key); generatedQuestions.push(q); return true;
 }
-
-const fileBody = `window.QUIZ12_AUTO_QUESTIONS = ${JSON.stringify(generatedQuestions, null, 2)};\n`;
-fs.writeFileSync(outputPath, fileBody, 'utf8');
-
-state.generalOffset = generalBank.length
-  ? ((state.generalOffset || 0) + RUN_GENERAL_COUNT) % generalBank.length
-  : 0;
-state.assetImageSignature = currentAssetSignature;
-state.processedImageAssets = [...new Set([...processedSet, ...newImageEntries.map(item => item.relativePath)])].sort();
-state.lastGeneratedAt = new Date().toISOString();
-fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + '\n', 'utf8');
-
-console.log(`Generated ${generatedQuestions.length} auto questions (${newImageQuestions.length} new image questions).`);
+for (const q of previous) admit(q);
+let added = 0;
+for (const q of bank) {
+  if (added >= RUN_GENERAL_COUNT) break;
+  if (q.reviewStatus !== 'verified' || !q.source || !q.verifiedAt || !q.category || !Number.isInteger(q.difficulty) || q.difficulty < 1 || q.difficulty > 5) continue;
+  if (admit({...q,img:q.img || ''})) added++;
+}
+fs.writeFileSync(outputPath,'window.QUIZ12_AUTO_QUESTIONS = '+JSON.stringify(generatedQuestions,null,2)+';\n','utf8');
+console.log('Preserved curated questions; admitted '+added+' reviewed entries.');

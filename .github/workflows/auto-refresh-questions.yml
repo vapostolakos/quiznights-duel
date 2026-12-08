@@ -24,6 +24,9 @@ jobs:
       - name: Generate auto questions
         run: node ./scripts/generate-auto-questions.mjs
 
+      - name: Validate before commit
+        run: node scripts/validate-quiz-questions.cjs
+
       - name: Commit updated auto questions
         run: |
           git config user.name "github-actions[bot]"

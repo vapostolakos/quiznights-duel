@@ -974,7 +974,7 @@ const QUESTION_POOL = [
 ].map(normalizeQuestionEntry).filter(Boolean);
 const DUEL_QUIZ_MODE_LABELS = {
     knowledge: 'Quiz Γνώσεων',
-    image: 'Quiz με Εικόνες'
+    image: 'Quiz με Σημαίες και Ήρωες'
 };
 let firebaseDb = null;
 let firebaseAuth = null;
@@ -1198,8 +1198,23 @@ function filterDuelQuestionMapByMode(questionMap, mode = 'knowledge') {
     const normalizedMode = mode === 'image' ? 'image' : 'knowledge';
     return new Map(Array.from(questionMap.entries()).filter(([, question]) => {
         const hasImage = questionHasDuelImageContent(question);
-        return normalizedMode === 'image' ? hasImage : !hasImage;
+        return normalizedMode === 'image' ? hasImage && isDuelFlagOrHeroQuestion(question) : !hasImage;
     }));
+}
+
+function isDuelFlagOrHeroQuestion(question) {
+    // Limit this mode without deleting entries from any of the source banks.
+    const allowedCategories = new Set(['flag', 'flags', 'hero', 'heroes', 'superhero', 'superheroes']);
+    if (allowedCategories.has(String(question.category || '').trim().toLowerCase())) return true;
+    const allowedImage = value => {
+        const image = typeof value === 'string' ? value : (value?.src || value?.img || value?.image || '');
+        const path = String(image).trim().replace(/\\/g, '/');
+        return /(?:^|\/)(?:flags|heroes)\//i.test(path) || /^(?:https?:)?\/\/(?:www\.)?flagcdn\.com\//i.test(path);
+    };
+    const image = question.img || question.image || question.imageUrl;
+    if (image) return allowedImage(image);
+    return question.optionType === 'image' && Array.isArray(question.o) &&
+        question.o.length > 0 && question.o.every(allowedImage);
 }
 
 function questionHasDuelImageContent(question) {
@@ -2349,7 +2364,7 @@ window.createRoom = async function createRoom() {
     const quizMode = ($('room-quiz-mode')?.value === 'image') ? 'image' : 'knowledge';
     const availableCount = getDuelAvailableQuestionCount(quizMode);
     if (!availableCount) {
-        alert(quizMode === 'image' ? 'Δεν υπάρχουν διαθέσιμες ερωτήσεις με εικόνες.' : 'Δεν υπάρχουν διαθέσιμες ερωτήσεις γνώσεων.');
+        alert(quizMode === 'image' ? 'Δεν υπάρχουν διαθέσιμες ερωτήσεις με σημαίες ή ήρωες.' : 'Δεν υπάρχουν διαθέσιμες ερωτήσεις γνώσεων.');
         return;
     }
     const questionCount = Math.max(1, Math.min(availableCount || QUESTIONS_PER_DUEL, Number($('room-question-count')?.value || QUESTIONS_PER_DUEL)));

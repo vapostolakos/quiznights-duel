@@ -753,9 +753,34 @@
         .duel-utility .lobby-actions { margin:.6rem 0 .8rem; }
         .duel-room-heading { display:grid; gap:.7rem; margin-bottom:.75rem; }
         .duel-room-title { display:flex; align-items:start; justify-content:space-between; gap:.5rem; }
-        .duel-room-exit { width:auto; min-width:44px; min-height:44px; }
+        .duel-top-nav { display:flex; justify-content:center; margin:0 0 .65rem; }
+        .duel-home-link {
+            display:inline-flex; align-items:center; gap:.4rem; min-height:44px; padding:.3rem .72rem;
+            color:#e7f2fd; background:#15273d; border:1px solid #516887;
+            border-radius:12px; text-decoration:none; font-size:.88rem; font-weight:700;
+        }
+        .duel-home-link img { object-fit:cover; border-radius:6px; }
+        .duel-home-link:focus-visible { outline:2px solid #a5e2ff; outline-offset:3px; }
+        .duel-room-exit { width:auto; min-width:44px; min-height:44px; max-width:9rem; font-size:.82rem; padding:.5rem .65rem; }
         .duel-room-invite { display:flex; align-items:center; flex-wrap:wrap; gap:.55rem .85rem; padding:.65rem; border:1px solid #485d78; border-radius:14px; background:#132238; }
         .duel-room-code { display:grid; gap:.24rem; width:max-content; }
+        .duel-invite-note { margin-top:.5rem; color:#bae6fd; }
+        .duel-join-from-invite { order:-1; }
+        .duel-create-details { border-top:1px solid #587095; }
+        .duel-create-details summary { padding:.66rem 0 .2rem; cursor:pointer; font-size:.88rem; font-weight:650; }
+        .duel-create-details[open] .duel-create-options { padding-top:.55rem; }
+        .duel-invite-actions { display:flex; flex:1 1 270px; flex-wrap:wrap; gap:.45rem; }
+        .duel-invite-actions .duel-copy-code, .duel-share-invite { flex:1 1 auto; min-height:44px; margin:0; }
+        .duel-share-invite { width:auto; color:#eff6ff; background:linear-gradient(130deg,#155486,#423a8c); }
+        .duel-share-options { width:100%; min-width:0; display:grid; gap:.55rem; color:#d5e5f6; font-size:.88rem; }
+        .duel-share-options[hidden] { display:none; }
+        .duel-share-links { display:flex; flex-wrap:wrap; gap:.4rem; }
+        .duel-share-links a, .duel-share-links button {
+            display:inline-flex; align-items:center; justify-content:center; min-height:44px; width:auto;
+            font:inherit; font-weight:650; padding:.45rem .7rem; border-radius:10px;
+            text-decoration:none; color:#e4f0fc; background:#243c56;
+        }
+        .duel-share-options input { min-width:0; width:100%; }
         .duel-room-code .code-pill { user-select:all; line-height:1.15; }
         .duel-copy-code { width:auto; margin:0; }
         .duel-copy-status { color:#cce9f5; font-size:.82rem; }
@@ -776,13 +801,17 @@
 </style>
 </head>
 <body>
-<button class="home-logo-btn" onclick="goToMainPage()" title="Αρχική Σελίδα" aria-label="Αρχική Σελίδα">
-    <img src="Quiz Nights-Logo.png" alt="Quiz Nights">
-</button>
+<nav class="duel-top-nav" aria-label="Πλοήγηση">
+    <a class="duel-home-link" href="https://www.quiz-nights.com/">
+        <img src="Quiz Nights-Logo.png" alt="" width="28" height="28">
+        <span aria-hidden="true">←</span><span>Κεντρική σελίδα</span>
+    </a>
+</nav>
 <div class="app">
     <div id="scr-auth" class="card">
         <div class="duel-section-heading"><p class="duel-kicker">QUIZ NIGHTS · ONLINE</p><h1>Μονομαχία</h1>
             <p>Συνδέσου για να δημιουργήσεις δωμάτιο ή να μπεις σε παιχνίδι φίλων.</p>
+            <p id="duel-invite-auth-note" class="duel-invite-note hidden" role="status"></p>
         </div>
         <div class="auth-box status-box">
             <h2>Λογαριασμός Παίκτη</h2>
@@ -831,23 +860,26 @@
         <div class="duel-launch-grid">
             <section class="duel-launch-card duel-launch-create" aria-labelledby="duel-create-title">
                 <h2 id="duel-create-title">Νέο δωμάτιο</h2>
-                <p>Διάλεξε παιχνίδι και στείλε τον κωδικό στους φίλους σου.</p>
-                <div class="duel-create-options">
-                    <label class="duel-create-mode" for="room-quiz-mode">Τύπος κουίζ
-                        <select id="room-quiz-mode"></select>
-                    </label>
-                    <label for="room-player-limit">Μέγιστοι παίκτες
-                        <select id="room-player-limit"></select>
-                    </label>
-                    <label for="room-question-count">Ερωτήσεις
-                        <select id="room-question-count"></select>
-                    </label>
-                </div>
+                <p id="duel-room-setup-summary">Γνώσεις · 10 ερωτήσεις · έως 10 παίκτες</p>
                 <button type="button" class="duel-create-cta" onclick="createRoom()">Δημιούργησε δωμάτιο</button>
+                <details class="duel-create-details">
+                    <summary>Ρυθμίσεις γύρου</summary>
+                    <div class="duel-create-options">
+                        <label class="duel-create-mode" for="room-quiz-mode">Τύπος κουίζ
+                            <select id="room-quiz-mode"></select>
+                        </label>
+                        <label for="room-player-limit">Μέγιστοι παίκτες
+                            <select id="room-player-limit"></select>
+                        </label>
+                        <label for="room-question-count">Ερωτήσεις
+                            <select id="room-question-count"></select>
+                        </label>
+                    </div>
+                </details>
             </section>
-            <section class="duel-launch-card duel-launch-join" aria-labelledby="duel-join-title">
-                <h2 id="duel-join-title">Έχεις κωδικό;</h2>
-                <p>Γράψε τον κωδικό που σου έδωσε ο φίλος σου.</p>
+            <section id="duel-invite-join-card" class="duel-launch-card duel-launch-join" aria-labelledby="duel-join-title">
+                <h2 id="duel-join-title">Είσοδος με κωδικό</h2>
+                <p id="duel-invite-join-note" class="hidden" role="status">Ο κωδικός της πρόσκλησης είναι ήδη έτοιμος.</p>
                 <form class="duel-join-form" onsubmit="joinRoom(); return false;">
                     <label for="join-room-code">Κωδικός δωματίου</label>
                     <input id="join-room-code" type="text" placeholder="π.χ. ABC123" maxlength="6" autocapitalize="characters" autocomplete="off" spellcheck="false" required>
@@ -865,7 +897,6 @@
             <div class="lobby-actions">
                 <button type="button" class="secondary" onclick="goToProfile()">Επεξεργασία προφίλ</button>
                 <button type="button" class="secondary duel-music-toggle" onclick="toggleDuelMusic()">🎼 Μουσική Off</button>
-                <button type="button" class="secondary" onclick="goToMainPage()">Κεντρική σελίδα</button>
                 <button type="button" class="secondary" onclick="logoutAccount()">Αποσύνδεση</button>
             </div>
         </details>
@@ -880,21 +911,33 @@
                             <p class="duel-kicker">QUIZ NIGHTS · ONLINE</p>
                             <h1>Δωμάτιο μονομαχίας</h1>
                         </div>
-                        <button type="button" class="duel-room-exit secondary" onclick="leaveRoom()">Έξοδος</button>
+                        <button type="button" class="duel-room-exit secondary" onclick="leaveRoom()">Πίσω στα δωμάτια</button>
                     </div>
                     <div class="duel-room-invite">
                         <div class="duel-room-code">
                             <span class="small">Κωδικός δωματίου</span>
                             <strong class="code-pill" id="room-code-pill">ROOM</strong>
                         </div>
-                        <button type="button" class="duel-copy-code" onclick="copyDuelRoomCode()">Αντιγραφή κωδικού</button>
+                        <div class="duel-invite-actions">
+                            <button id="duel-share-invite" type="button" class="duel-share-invite" onclick="shareDuelInvite()" aria-controls="duel-share-options">Κοινοποίηση πρόσκλησης</button>
+                            <button type="button" class="duel-copy-code" onclick="copyDuelRoomCode()">Αντιγραφή κωδικού</button>
+                        </div>
+                        <div id="duel-share-options" class="duel-share-options" hidden>
+                            <p>Διάλεξε εφαρμογή ή αντέγραψε τον σύνδεσμο.</p>
+                            <div class="duel-share-links">
+                                <a id="duel-share-whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                                <a id="duel-share-telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
+                                <button type="button" onclick="copyDuelInviteLink()">Αντιγραφή συνδέσμου</button>
+                            </div>
+                            <input id="duel-invite-url" type="url" aria-label="Σύνδεσμος πρόσκλησης" readonly>
+                        </div>
                         <span id="duel-copy-status" role="status" class="duel-copy-status"></span>
                     </div>
                     <p id="room-status-text" role="status">Αναμονή για παίκτες…</p>
                     <a class="duel-chat-jump" href="#duel-chat-panel">Πήγαινε στη συνομιλία</a>
                 </header>
                 <div id="question-area-wait" class="status-box duel-waiting">
-                    Στείλε τον κωδικό στους φίλους σου. Η μονομαχία ξεκινά αυτόματα μόλις μπει άλλος παίκτης.
+                    Κοινοποίησε την πρόσκληση στους φίλους σου. Η μονομαχία ξεκινά αυτόματα όταν μπουν αρκετοί παίκτες.
                 </div>
                 <div class="room-roster">
                     <div class="small">Παίκτες δωματίου</div>
@@ -2439,6 +2482,15 @@ function getSortedPlayers(players = {}) {
     });
 }
 
+function updateDuelRoomSetupSummary() {
+    const mode = $('room-quiz-mode')?.value || 'knowledge';
+    const players = Number($('room-player-limit')?.value || 10);
+    const questions = Number($('room-question-count')?.value || QUESTIONS_PER_DUEL);
+    const label = mode === 'image' ? 'Σημαίες και Υπερήρωες' : 'Γνώσεις';
+    const summary = $('duel-room-setup-summary');
+    if (summary) summary.textContent = `${label} · ${questions} ${questions === 1 ? 'ερώτηση' : 'ερωτήσεις'} · έως ${players} ${players === 1 ? 'παίκτη' : 'παίκτες'}`;
+}
+
 function populateRoomPlayerLimitOptions() {
     const select = $('room-player-limit');
     if (!select) return;
@@ -2460,6 +2512,7 @@ function populateRoomQuestionCountOptions() {
         const selected = value === selectedValue ? 'selected' : '';
         return `<option value="${value}" ${selected}>${value}</option>`;
     }).join('');
+    updateDuelRoomSetupSummary();
 }
 
 function populateRoomQuizModeOptions() {
@@ -2552,6 +2605,103 @@ window.joinRoom = async function joinRoom() {
     await openRoom(code);
 };
 
+const DUEL_INVITE_PENDING_KEY = 'quiz-nights-duel-invite';
+let pendingDuelInvite = '';
+
+function normalizeDuelInviteCode(value) {
+    const code = String(value || '').trim().toUpperCase();
+    return /^[A-Z0-9]{4,6}$/.test(code) ? code : '';
+}
+
+function initializeDuelInviteEntry() {
+    const query = new URL(window.location.href).searchParams;
+    let room = query.get('room');
+    try {
+        if (query.has('room')) {
+            if (normalizeDuelInviteCode(room)) sessionStorage.setItem(DUEL_INVITE_PENDING_KEY, normalizeDuelInviteCode(room));
+            else sessionStorage.removeItem(DUEL_INVITE_PENDING_KEY);
+        } else room = sessionStorage.getItem(DUEL_INVITE_PENDING_KEY);
+    } catch {}
+    pendingDuelInvite = normalizeDuelInviteCode(room);
+    if (!pendingDuelInvite) return;
+    $('join-room-code').value = pendingDuelInvite;
+    $('duel-invite-join-card').classList.add('duel-join-from-invite');
+    $('duel-invite-join-note').classList.remove('hidden');
+    const note = $('duel-invite-auth-note');
+    note.textContent = `Έχεις πρόσκληση για το δωμάτιο ${pendingDuelInvite}. Συνδέσου και πάτησε «Μπες στο δωμάτιο».`;
+    note.classList.remove('hidden');
+}
+
+function clearDuelInviteEntry() {
+    if (!pendingDuelInvite) return;
+    pendingDuelInvite = '';
+    $('duel-invite-join-card').classList.remove('duel-join-from-invite');
+    $('duel-invite-join-note').classList.add('hidden');
+    $('duel-invite-auth-note').classList.add('hidden');
+    try { sessionStorage.removeItem(DUEL_INVITE_PENDING_KEY); } catch {}
+    const url = new URL(window.location.href);
+    if (url.searchParams.has('room')) {
+        url.searchParams.delete('room');
+        history.replaceState(history.state, '', url.href);
+    }
+}
+
+function getDuelInviteData() {
+    const code = normalizeDuelInviteCode(currentRoomCode);
+    if (!code) return null;
+    const url = new URL('https://duel.quiz-nights.com/');
+    url.searchParams.set('room', code);
+    return { title: 'Quiz Nights: Μονομαχία', text: `Έλα να παίξουμε Quiz Nights! Κωδικός δωματίου: ${code}`, url: url.href };
+}
+
+function showDuelInviteOptions(data, moveFocus = true) {
+    const telegram = new URL('https://t.me/share/url');
+    telegram.searchParams.set('url', data.url);
+    telegram.searchParams.set('text', data.text);
+    const whatsapp = new URL('https://wa.me/');
+    whatsapp.searchParams.set('text', data.text + ' ' + data.url);
+    $('duel-share-telegram').href = telegram.href;
+    $('duel-share-whatsapp').href = whatsapp.href;
+    $('duel-invite-url').value = data.url;
+    $('duel-share-options').hidden = false;
+    if (moveFocus) $('duel-share-whatsapp').focus();
+}
+
+window.shareDuelInvite = async function shareDuelInvite() {
+    const data = getDuelInviteData();
+    if (!data) return;
+    const button = $('duel-share-invite');
+    button.disabled = true;
+    try {
+        if (typeof navigator.share === 'function' &&
+            (typeof navigator.canShare !== 'function' || navigator.canShare(data))) {
+            await navigator.share(data);
+            return;
+        }
+    } catch (error) {
+        if (error?.name === 'AbortError') return;
+    } finally {
+        button.disabled = false;
+    }
+    if (getDuelInviteData()?.url === data.url) showDuelInviteOptions(data);
+};
+
+window.copyDuelInviteLink = async function copyDuelInviteLink() {
+    const data = getDuelInviteData();
+    if (!data) return;
+    const status = $('duel-copy-status');
+    try {
+        await navigator.clipboard.writeText(data.url);
+        status.textContent = 'Ο σύνδεσμος αντιγράφηκε.';
+    } catch {
+        if (getDuelInviteData()?.url !== data.url) return;
+        showDuelInviteOptions(data, false);
+        $('duel-invite-url').focus();
+        $('duel-invite-url').select();
+        status.textContent = 'Αντέγραψε τον επιλεγμένο σύνδεσμο.';
+    }
+};
+
 window.copyDuelRoomCode = async function copyDuelRoomCode() {
     if (!currentRoomCode) return;
     const message = $('duel-copy-status');
@@ -2567,6 +2717,11 @@ async function openRoom(code) {
     currentRoomCode = code;
     $('room-code-pill').textContent = code;
     $('duel-copy-status').textContent = '';
+    $('duel-share-options').hidden = true;
+    $('duel-invite-url').value = '';
+    $('duel-share-whatsapp').removeAttribute('href');
+    $('duel-share-telegram').removeAttribute('href');
+    clearDuelInviteEntry();
     show('scr-room');
     subscribeRoom(code);
     subscribeMessages(code);
@@ -3095,6 +3250,7 @@ function renderEmojiReactionPicker(itemId) {
 }
 
 async function start() {
+    initializeDuelInviteEntry();
     if (!hasFirebaseConfig()) {
         alert('Λείπει το Firebase config.');
         return;
@@ -3134,6 +3290,8 @@ $('chat-input').addEventListener('keydown', event => {
 populateRoomPlayerLimitOptions();
 populateRoomQuizModeOptions();
 populateRoomQuestionCountOptions();
+$('room-player-limit').addEventListener('change', updateDuelRoomSetupSummary);
+$('room-question-count').addEventListener('change', updateDuelRoomSetupSummary);
 updateDuelMusicButtons();
 bindDuelMusicResumeHooks();
 if (duelMusicEnabled) {

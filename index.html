@@ -974,7 +974,7 @@ const QUESTION_POOL = [
 ].map(normalizeQuestionEntry).filter(Boolean);
 const DUEL_QUIZ_MODE_LABELS = {
     knowledge: 'Quiz Γνώσεων',
-    image: 'Quiz με Σημαίες και Ήρωες'
+    image: 'Quiz με Σημαίες Κρατών και Υπερήρωες'
 };
 let firebaseDb = null;
 let firebaseAuth = null;
@@ -1202,19 +1202,54 @@ function filterDuelQuestionMapByMode(questionMap, mode = 'knowledge') {
     }));
 }
 
+// Quiz definition: UN member and non-member observer state flags.
+const DUEL_NATIONAL_FLAG_CODES = new Set('ad ae af ag al am ao ar at au az ba bb bd be bf bg bh bi bj bn bo br bs bt bw by bz ca cd cf cg ch ci cl cm cn co cr cu cv cy cz de dj dk dm do dz ec ee eg er es et fi fj fm fr ga gb gd ge gh gm gn gq gr gt gw gy hn hr ht hu id ie il in iq ir is it jm jo jp ke kg kh ki km kn kp kr kw kz la lb lc li lk lr ls lt lu lv ly ma mc md me mg mh mk ml mm mn mr mt mu mv mw mx my mz na ne ng ni nl no np nr nz om pa pe pg ph pk pl ps pt pw py qa ro rs ru rw sa sb sc sd se sg si sk sl sm sn so sr ss st sv sy sz td tg th tj tl tm tn to tr tt tv tz ua ug us uy uz va vc ve vn vu ws ye za zm zw'.split(' '));
+const DUEL_LOCAL_FLAG_CODES = {
+    'japan.svg': 'jp', 'flag_of_japan.svg.png': 'jp',
+    'france.svg': 'fr', 'download.jpg': 'fr',
+    'italy.svg': 'it', 'italy-flag-wallpaper_1024x1024.jpg': 'it',
+    'germany.svg': 'de', 'flag_of_germany.svg.webp': 'de',
+    'greece.svg': 'gr', 'flag-greece.webp': 'gr',
+    'brazil.svg': 'br', 'brazilian-flag-waving-stockcake.webp': 'br'
+};
+const DUEL_SUPERHERO_ASSETS = {
+    'bat-emblem.svg': 'batman', 'bat-emblem.jpg': 'batman',
+    'spider-emblem.svg': 'spider man', 'spider-emblem.jpg': 'spider man',
+    'captain_america_shield.jpg': 'captain america',
+    'hammer-icon.svg': 'thor', 'hammer-icon.jpg': 'thor',
+    'lantern-ring.svg': 'green lantern', 'lantern-ring.jpg': 'green lantern',
+    'doctor-strange.jpg': 'doctor strange', 'wonder-woman.jpg': 'wonder woman',
+    'doctor-fate.jpg': 'doctor fate', 'captain-marvel.jpg': 'captain marvel',
+    'deadpool.jpg': 'deadpool', 'jean-grey.jpg': 'jean grey',
+    'black-panther.jpg': 'black panther', 'doctor-manhattan.jpg': 'doctor manhattan'
+};
+
+function duelImagePath(value) {
+    const image = typeof value === 'string' ? value : (value?.src || value?.img || value?.image || '');
+    return String(image).trim().replace(/\\/g, '/').split(/[?#]/, 1)[0].toLowerCase();
+}
+
+function getDuelNationalFlagCode(value) {
+    const path = duelImagePath(value);
+    const cdn = path.match(/^(?:https?:)?\/\/(?:www\.)?flagcdn\.com\/(?:[a-z0-9]+\/)?([a-z]{2})\.(?:png|svg|webp)$/);
+    if (cdn) return DUEL_NATIONAL_FLAG_CODES.has(cdn[1]) ? cdn[1] : '';
+    const local = path.match(/^(?:\.\/|\/)?assets\/images\/questions\/flags\/([^/]+)$/);
+    return local ? DUEL_LOCAL_FLAG_CODES[local[1]] || '' : '';
+}
+
 function isDuelFlagOrHeroQuestion(question) {
-    // Limit this mode without deleting entries from any of the source banks.
-    const allowedCategories = new Set(['flag', 'flags', 'hero', 'heroes', 'superhero', 'superheroes']);
-    if (allowedCategories.has(String(question.category || '').trim().toLowerCase())) return true;
-    const allowedImage = value => {
-        const image = typeof value === 'string' ? value : (value?.src || value?.img || value?.image || '');
-        const path = String(image).trim().replace(/\\/g, '/');
-        return /(?:^|\/)(?:flags|heroes)\//i.test(path) || /^(?:https?:)?\/\/(?:www\.)?flagcdn\.com\//i.test(path);
-    };
+    // All shown images must be in scope, including distractors.
     const image = question.img || question.image || question.imageUrl;
-    if (image) return allowedImage(image);
-    return question.optionType === 'image' && Array.isArray(question.o) &&
-        question.o.length > 0 && question.o.every(allowedImage);
+    const imageOptions = question.optionType === 'image';
+    if (imageOptions && (!Array.isArray(question.o) || !question.o.length ||
+        !question.o.every(option => getDuelNationalFlagCode(option)))) return false;
+    if (!image) return imageOptions;
+    if (getDuelNationalFlagCode(image)) {
+        return normalizeDuelPrompt(question.o?.[question.a]) !== 'brazilian';
+    }
+    const hero = duelImagePath(image).match(/^(?:\.\/|\/)?assets\/images\/questions\/heroes\/([^/]+)$/);
+    return Boolean(hero && DUEL_SUPERHERO_ASSETS[hero[1]] &&
+        normalizeDuelPrompt(question.o?.[question.a]) === DUEL_SUPERHERO_ASSETS[hero[1]]);
 }
 
 function questionHasDuelImageContent(question) {

@@ -861,11 +861,10 @@
             <section class="duel-launch-card duel-launch-create" aria-labelledby="duel-create-title">
                 <h2 id="duel-create-title">Νέο δωμάτιο</h2>
                 <p id="duel-room-setup-summary">Γνώσεις · 10 ερωτήσεις · έως 10 παίκτες</p>
-                <button type="button" class="duel-create-cta" onclick="createRoom()">Δημιούργησε δωμάτιο</button>
-                <details class="duel-create-details">
+                <details class="duel-create-details" open>
                     <summary>Ρυθμίσεις γύρου</summary>
                     <div class="duel-create-options">
-                        <label class="duel-create-mode" for="room-quiz-mode">Τύπος κουίζ
+                        <label class="duel-create-mode" for="room-quiz-mode">Κατηγορία
                             <select id="room-quiz-mode"></select>
                         </label>
                         <label for="room-player-limit">Μέγιστοι παίκτες
@@ -876,6 +875,7 @@
                         </label>
                     </div>
                 </details>
+                <button type="button" class="duel-create-cta" onclick="createRoom()">Δημιούργησε δωμάτιο</button>
             </section>
             <section id="duel-invite-join-card" class="duel-launch-card duel-launch-join" aria-labelledby="duel-join-title">
                 <h2 id="duel-join-title">Είσοδος με κωδικό</h2>
@@ -1100,9 +1100,16 @@ const QUESTION_POOL = [
     ...(Array.isArray(window.QUIZ12_AUTO_QUESTIONS) ? window.QUIZ12_AUTO_QUESTIONS : [])
 ].map(normalizeQuestionEntry).filter(Boolean);
 const DUEL_QUIZ_MODE_LABELS = {
-    knowledge: 'Quiz Γνώσεων',
-    image: 'Quiz με Σημαίες Κρατών και Υπερήρωες'
+    knowledge: 'Γνώσεις',
+    flags: 'Σημαίες',
+    heroes: 'Υπερήρωες',
+    image: 'Σημαίες και Υπερήρωες' // Compatibility for already-created rooms.
 };
+const DUEL_ROOM_CREATE_MODES = ['knowledge', 'flags', 'heroes'];
+
+function normalizeDuelQuizMode(mode) {
+    return mode === 'image' || DUEL_ROOM_CREATE_MODES.includes(mode) ? mode : 'knowledge';
+}
 let firebaseDb = null;
 let firebaseAuth = null;
 let firebaseApp = null;
@@ -1322,10 +1329,13 @@ function getUniqueDuelQuestionMap() {
 }
 
 function filterDuelQuestionMapByMode(questionMap, mode = 'knowledge') {
-    const normalizedMode = mode === 'image' ? 'image' : 'knowledge';
+    const normalizedMode = normalizeDuelQuizMode(mode);
     return new Map(Array.from(questionMap.entries()).filter(([, question]) => {
         const hasImage = questionHasDuelImageContent(question);
-        return normalizedMode === 'image' ? hasImage && isDuelFlagOrHeroQuestion(question) : !hasImage;
+        if (normalizedMode === 'knowledge') return !hasImage;
+        if (!hasImage) return false;
+        const visualMode = getDuelVisualQuizMode(question);
+        return normalizedMode === 'image' ? Boolean(visualMode) : visualMode === normalizedMode;
     }));
 }
 
@@ -1364,19 +1374,19 @@ function getDuelNationalFlagCode(value) {
     return local ? DUEL_LOCAL_FLAG_CODES[local[1]] || '' : '';
 }
 
-function isDuelFlagOrHeroQuestion(question) {
-    // All shown images must be in scope, including distractors.
+function getDuelVisualQuizMode(question) {
+    // Every visible image, including a visual distractor, must fit the mode.
     const image = question.img || question.image || question.imageUrl;
     const imageOptions = question.optionType === 'image';
     if (imageOptions && (!Array.isArray(question.o) || !question.o.length ||
-        !question.o.every(option => getDuelNationalFlagCode(option)))) return false;
-    if (!image) return imageOptions;
+        !question.o.every(option => getDuelNationalFlagCode(option)))) return '';
+    if (!image) return imageOptions ? 'flags' : '';
     if (getDuelNationalFlagCode(image)) {
-        return normalizeDuelPrompt(question.o?.[question.a]) !== 'brazilian';
+        return normalizeDuelPrompt(question.o?.[question.a]) !== 'brazilian' ? 'flags' : '';
     }
     const hero = duelImagePath(image).match(/^(?:\.\/|\/)?assets\/images\/questions\/heroes\/([^/]+)$/);
-    return Boolean(hero && DUEL_SUPERHERO_ASSETS[hero[1]] &&
-        normalizeDuelPrompt(question.o?.[question.a]) === DUEL_SUPERHERO_ASSETS[hero[1]]);
+    return !imageOptions && hero && DUEL_SUPERHERO_ASSETS[hero[1]] &&
+        normalizeDuelPrompt(question.o?.[question.a]) === DUEL_SUPERHERO_ASSETS[hero[1]] ? 'heroes' : '';
 }
 
 function questionHasDuelImageContent(question) {
@@ -2486,7 +2496,7 @@ function updateDuelRoomSetupSummary() {
     const mode = $('room-quiz-mode')?.value || 'knowledge';
     const players = Number($('room-player-limit')?.value || 10);
     const questions = Number($('room-question-count')?.value || QUESTIONS_PER_DUEL);
-    const label = mode === 'image' ? 'Σημαίες και Υπερήρωες' : 'Γνώσεις';
+    const label = DUEL_QUIZ_MODE_LABELS[normalizeDuelQuizMode(mode)];
     const summary = $('duel-room-setup-summary');
     if (summary) summary.textContent = `${label} · ${questions} ${questions === 1 ? 'ερώτηση' : 'ερωτήσεις'} · έως ${players} ${players === 1 ? 'παίκτη' : 'παίκτες'}`;
 }
@@ -2518,10 +2528,9 @@ function populateRoomQuestionCountOptions() {
 function populateRoomQuizModeOptions() {
     const select = $('room-quiz-mode');
     if (!select) return;
-    select.innerHTML = `
-        <option value="knowledge">${DUEL_QUIZ_MODE_LABELS.knowledge}</option>
-        <option value="image">${DUEL_QUIZ_MODE_LABELS.image}</option>
-    `;
+    select.innerHTML = DUEL_ROOM_CREATE_MODES.map(mode =>
+        `<option value="${mode}">${DUEL_QUIZ_MODE_LABELS[mode]}</option>`
+    ).join('');
     select.value = 'knowledge';
     select.onchange = () => populateRoomQuestionCountOptions();
 }
@@ -2533,10 +2542,11 @@ window.createRoom = async function createRoom() {
     }
 
     const maxPlayers = Math.max(1, Math.min(MAX_ROOM_PLAYERS, Number($('room-player-limit')?.value || 10)));
-    const quizMode = ($('room-quiz-mode')?.value === 'image') ? 'image' : 'knowledge';
+    const selectedMode = $('room-quiz-mode')?.value;
+    const quizMode = DUEL_ROOM_CREATE_MODES.includes(selectedMode) ? selectedMode : 'knowledge';
     const availableCount = getDuelAvailableQuestionCount(quizMode);
     if (!availableCount) {
-        alert(quizMode === 'image' ? 'Δεν υπάρχουν διαθέσιμες ερωτήσεις με σημαίες ή ήρωες.' : 'Δεν υπάρχουν διαθέσιμες ερωτήσεις γνώσεων.');
+        alert('Δεν υπάρχουν διαθέσιμες ερωτήσεις για: ' + DUEL_QUIZ_MODE_LABELS[quizMode] + '.');
         return;
     }
     const questionCount = Math.max(1, Math.min(availableCount || QUESTIONS_PER_DUEL, Number($('room-question-count')?.value || QUESTIONS_PER_DUEL)));
@@ -2882,7 +2892,7 @@ function renderRoom() {
     const roomCapacity = getRoomCapacity(currentRoomData);
 
     const totalQuestions = currentRoomData.questionCount || currentRoomData.questions?.length || QUESTIONS_PER_DUEL;
-    const quizModeLabel = DUEL_QUIZ_MODE_LABELS[currentRoomData.quizMode || 'knowledge'] || DUEL_QUIZ_MODE_LABELS.knowledge;
+    const quizModeLabel = DUEL_QUIZ_MODE_LABELS[normalizeDuelQuizMode(currentRoomData.quizMode)];
     $('room-status-text').textContent =
         status === 'waiting' ? `Αναμονή για παίκτες (${playerCount}/${roomCapacity}) · ${totalQuestions} ερωτήσεις · ${quizModeLabel}` :
         status === 'active' ? `Η μονομαχία ξεκίνησε · ${playerCount}/${roomCapacity} παίκτες · ${totalQuestions} ερωτήσεις · ${quizModeLabel}` :

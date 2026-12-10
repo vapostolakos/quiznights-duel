@@ -798,6 +798,77 @@
             .duel-utility .lobby-actions { grid-template-columns:repeat(2,minmax(0,1fr)); }
             .roster-grid { grid-template-columns:1fr; }
         }
+
+        /* One set of surfaces and controls for the Duel lobby and sign-in. */
+        #scr-auth, #scr-lobby {
+            --duel-dashboard-ink:#eff6ff;
+            --duel-dashboard-muted:#cbd9ea;
+            --duel-dashboard-edge:#435e7c;
+            --duel-dashboard-surface:linear-gradient(140deg,#17263e,#1e304b);
+            --duel-dashboard-quiet:linear-gradient(132deg,#222f49,#253d52);
+            --duel-dashboard-blue:linear-gradient(130deg,#1d4e8e 0%,#423486 100%);
+            --duel-dashboard-mint:linear-gradient(130deg,#11545e 0%,#17634c 100%);
+        }
+        #scr-auth .duel-section-heading > p:not(.duel-kicker),
+        #scr-lobby .duel-section-heading > p:not(.duel-kicker) { color:var(--duel-dashboard-muted); }
+        #scr-auth .auth-box, #scr-auth .profile-box {
+            background:var(--duel-dashboard-surface);
+            border:1px solid var(--duel-dashboard-edge);
+            border-radius:17px;
+            padding:clamp(.85rem, 3vw, 1.15rem);
+        }
+        #scr-auth .auth-box h2, #scr-auth .duel-profile-title {
+            margin:0; color:var(--duel-dashboard-ink); font-size:1.04rem; letter-spacing:0; text-align:left;
+        }
+        #scr-auth .auth-note, #scr-auth .avatar-choice-label, #scr-auth .profile-password-box .small {
+            color:var(--duel-dashboard-muted);
+        }
+        #scr-auth .auth-box input, #scr-auth .profile-box input, #scr-lobby .duel-join-form input {
+            min-height:44px; background:#0f2034; border:1px solid #516b89; border-radius:11px; color:var(--duel-dashboard-ink);
+        }
+        #scr-auth input::placeholder, #scr-lobby .duel-join-form input::placeholder {
+            color:#afc2d7; opacity:1;
+        }
+        #scr-auth .auth-actions button,
+        #scr-auth .profile-box :is(.duel-ui-primary, button.secondary),
+        #scr-lobby .duel-utility .lobby-actions button,
+        #scr-lobby :is(.duel-create-cta,.duel-join-cta) {
+            min-height:44px; min-width:0; border-radius:11px;
+            padding:.62rem .72rem; color:var(--duel-dashboard-ink);
+            border:1px solid #526a87; font-size:.88rem; line-height:1.35;
+            background:var(--duel-dashboard-quiet); box-shadow:none;
+        }
+        #scr-auth .auth-actions .duel-ui-primary,
+        #scr-auth .profile-box .duel-ui-primary,
+        #scr-lobby .duel-create-cta {
+            background:var(--duel-dashboard-blue); border-color:#6a7fc3;
+        }
+        #scr-lobby .duel-join-cta {
+            background:var(--duel-dashboard-mint); border-color:#459584;
+        }
+        #scr-auth :is(.auth-actions,.profile-box) button:hover,
+        #scr-lobby :is(.duel-utility,.duel-launch-card) button:hover {
+            filter:brightness(1.09);
+        }
+        #scr-lobby .duel-utility {
+            margin-top:.65rem; overflow:hidden; padding:0 .78rem;
+            border:1px solid var(--duel-dashboard-edge); border-radius:14px;
+            background:var(--duel-dashboard-surface); color:var(--duel-dashboard-muted);
+        }
+        #scr-lobby .duel-utility summary {
+            min-height:44px; padding:.78rem .1rem;
+            color:var(--duel-dashboard-ink); line-height:1.45;
+        }
+        #scr-lobby .duel-utility-guide summary::marker { color:#91c9fc; }
+        #scr-lobby .duel-utility-profile summary::marker { color:#88dec7; }
+        #scr-lobby .duel-utility summary:hover { color:#c6e7ff; }
+        #scr-lobby .duel-utility summary:focus-visible { outline-offset:-2px; border-radius:8px; }
+        #scr-lobby .duel-utility-guide > p { line-height:1.55; }
+        #scr-lobby .duel-utility .lobby-actions { gap:.45rem; }
+        @media (max-width:640px) {
+            #scr-auth .auth-actions { gap:.5rem; }
+            #scr-lobby .duel-utility { padding-inline:.62rem; }
+        }
 </style>
 </head>
 <body>
@@ -820,9 +891,9 @@
                 <input id="auth-password" type="password" aria-label="Κωδικός" placeholder="Κωδικός" autocomplete="current-password">
             </div>
             <div class="auth-actions">
-                <button onclick="registerAccount()">Δημιουργία Λογαριασμού</button>
-                <button class="salmon-btn" onclick="loginAccount()">Σύνδεση</button>
-                <button class="google-btn" onclick="loginWithGoogle()">Σύνδεση με Google</button>
+                <button type="button" class="duel-ui-secondary" onclick="registerAccount()">Δημιουργία λογαριασμού</button>
+                <button type="button" class="duel-ui-primary" onclick="loginAccount()">Σύνδεση</button>
+                <button type="button" class="duel-ui-secondary" onclick="loginWithGoogle()">Σύνδεση με Google</button>
             </div>
             <div id="auth-status" class="auth-note">Σύνδεσε πρώτα λογαριασμό και μετά αποθήκευσε το profile σου.</div>
         </div>
@@ -832,12 +903,13 @@
                 <div id="profile-avatar-fallback" class="avatar-fallback">👤</div>
             </div>
             <div class="stack">
+                <h2 class="duel-profile-title">Το προφίλ σου</h2>
                 <div class="grid-2">
                     <input id="profile-first-name" type="text" placeholder="Όνομα">
                     <input id="profile-last-name" type="text" placeholder="Επώνυμο">
                 </div>
-                <input id="profile-nickname" type="text" placeholder="Nickname για μονομαχίες">
-                <div class="avatar-choice-label">Διάλεξε ένα από τα default avatars ή ανέβασε δική σου φωτογραφία.</div>
+                <input id="profile-nickname" type="text" placeholder="Ψευδώνυμο για μονομαχίες">
+                <div class="avatar-choice-label">Διάλεξε μια έτοιμη εικόνα ή ανέβασε δική σου φωτογραφία.</div>
                 <div id="default-avatar-picker" class="avatar-picker"></div>
                 <input id="profile-avatar-file" type="file" accept="image/*">
                 <div class="profile-password-box">
@@ -845,7 +917,7 @@
                     <input id="profile-new-password" type="password" placeholder="Νέος κωδικός">
                     <button class="secondary" onclick="changeAccountPassword()">Αλλαγή Κωδικού</button>
                 </div>
-                <button onclick="saveProfile()">Αποθήκευση Προφίλ</button>
+                <button type="button" class="duel-ui-primary" onclick="saveProfile()">Αποθήκευση προφίλ</button>
                 <button class="secondary" id="btn-back-lobby" onclick="backToLobby()">Επιστροφή στα δωμάτια</button>
             </div>
         </div>
@@ -887,11 +959,11 @@
                 </form>
             </section>
         </div>
-        <details class="duel-utility">
-            <summary>Πώς παίζεται</summary>
+        <details class="duel-utility duel-utility-guide">
+            <summary>Οδηγίες παιχνιδιού</summary>
             <p>Όλοι παίζουν το ίδιο σετ ερωτήσεων με τον δικό τους ρυθμό. Το σκορ ενημερώνεται ζωντανά. Το δωμάτιο χωράει 1 έως 20 παίκτες.</p>
         </details>
-        <details class="duel-utility">
+        <details class="duel-utility duel-utility-profile">
             <summary>Προφίλ και ρυθμίσεις</summary>
             <div id="lobby-profile-card" class="player-card"></div>
             <div class="lobby-actions">

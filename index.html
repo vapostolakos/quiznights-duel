@@ -1156,19 +1156,41 @@ function shuffleArray(items) {
     return copy;
 }
 
-function getDuelQuestionId(question) {
-    if (!question) return '';
-    return String(question.id || question.q || '').trim();
+function normalizeDuelPrompt(value) {
+    return String(value || '').normalize('NFD').toLowerCase().replace(/\p{M}/gu, '')
+        .replace(/ς/g, 'σ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 
+function getDuelQuestionId(question) {
+    if (!question) return '';
+    const explicit = String(question.id || '').trim();
+    if (explicit) return explicit;
+    const prompt = String(question.q || '').trim();
+    if (!prompt || !questionHasDuelImageContent(question)) return prompt;
+    // Many flags and maps share exactly the same prompt. Keep their IDs distinct
+    // and stable when the options are shuffled.
+    const image = String(question.img || question.image || question.imageUrl || '').trim();
+    const correct = question.o?.[question.a];
+    const visualAnswer = typeof correct === 'string' ? correct : (correct?.src || correct?.img || correct?.image || correct?.label || '');
+    return `image:${JSON.stringify([prompt, image, image ? '' : visualAnswer])}`;
+}
+
+let duelQuestionMapCache;
 function getUniqueDuelQuestionMap() {
+    if (duelQuestionMapCache) return duelQuestionMapCache;
     const questionMap = new Map();
+    const knowledgePrompts = new Set();
     QUESTION_POOL.forEach(question => {
         const id = getDuelQuestionId(question);
-        if (id && !questionMap.has(id)) {
-            questionMap.set(id, question);
+        if (!id || questionMap.has(id)) return;
+        if (!questionHasDuelImageContent(question)) {
+            const promptKey = normalizeDuelPrompt(question.q);
+            if (knowledgePrompts.has(promptKey)) return;
+            knowledgePrompts.add(promptKey);
         }
+        questionMap.set(id, question);
     });
+    duelQuestionMapCache = questionMap;
     return questionMap;
 }
 
@@ -1218,11 +1240,11 @@ function mergeDuelQuestionIds(baseIds, appendIds, limit) {
     return Number.isFinite(limit) ? merged.slice(-limit) : merged;
 }
 
-function getProfileQuestionMemory(profile, questionMap, count) {
+function getProfileQuestionMemory(profile, questionMap) {
     const recentIds = normalizeDuelQuestionIdList(profile?.recentQuestionIds, questionMap);
     let seenIds = normalizeDuelQuestionIdList(profile?.seenQuestionIds, questionMap);
     if (questionMap.size && seenIds.length >= questionMap.size) {
-        seenIds = recentIds.slice(-Math.max(count * 3, DUEL_QUESTION_MEMORY_RECENT_LIMIT));
+        seenIds = []; // Start a new cycle only after exhausting this mode.
     }
     return {
         id: profile?.id || profile?.uid || '',
@@ -1241,11 +1263,7 @@ function buildDuelQuestionSelection(count = QUESTIONS_PER_DUEL, profiles = [], m
         return { questions: [], updatedMemories: {} };
     }
     const scopedProfiles = (Array.isArray(profiles) && profiles.length ? profiles : [currentProfile || { id: 'guest' }]).filter(Boolean);
-    const memories = scopedProfiles.map(profile => getProfileQuestionMemory(profile, questionMap, normalizedCount));
-    const imageSet = new Set(allIds.filter(id => {
-        const question = questionMap.get(id);
-        return !!(question?.img && String(question.img).trim());
-    }));
+    const memories = scopedProfiles.map(profile => getProfileQuestionMemory(profile, questionMap));
 
     const scoredIds = shuffleArray(allIds)
         .map(id => {
@@ -1260,31 +1278,9 @@ function buildDuelQuestionSelection(count = QUESTIONS_PER_DUEL, profiles = [], m
             (left.seenCount - right.seenCount)
         );
 
-    const targetImageCount = Math.min(
-        Math.max(2, Math.ceil(normalizedCount * 0.3)),
-        normalizedCount,
-        imageSet.size
-    );
-
-    const selectedIds = [];
-    let selectedImageCount = 0;
-
-    function addRanked(source, requireImage = false) {
-        for (const item of source) {
-            if (selectedIds.length >= normalizedCount) break;
-            if (selectedIds.includes(item.id)) continue;
-            const isImage = imageSet.has(item.id);
-            if (requireImage && !isImage) continue;
-            selectedIds.push(item.id);
-            if (isImage) selectedImageCount += 1;
-        }
-    }
-
-    addRanked(scoredIds, true);
-    if (selectedImageCount < targetImageCount) {
-        addRanked(scoredIds.filter(item => !selectedIds.includes(item.id)), true);
-    }
-    addRanked(scoredIds);
+    // Random ties were established before scoring; do not reshuffle the results
+    // and put repeats ahead of the remaining unseen questions at cycle end.
+    const selectedIds = scoredIds.slice(0, normalizedCount).map(item => item.id);
 
     const updatedMemories = {};
     memories.forEach(memory => {
@@ -1299,7 +1295,7 @@ function buildDuelQuestionSelection(count = QUESTIONS_PER_DUEL, profiles = [], m
     });
 
     return {
-        questions: shuffleArray(selectedIds.map(id => questionMap.get(id)).filter(Boolean)).map(shuffleQuestionOptions),
+        questions: selectedIds.map(id => shuffleQuestionOptions(questionMap.get(id))),
         updatedMemories
     };
 }
@@ -1556,15 +1552,16 @@ function buildDuelAudiencePercents(question, hiddenOptions = []) {
 }
 
 function getDuelSwapCandidate(currentQuestion, mode = currentRoomData?.quizMode || 'knowledge') {
-    const usedTexts = new Set((currentRoomData?.questions || []).map(item => item?.q).filter(Boolean));
-    if (currentQuestion?.q) usedTexts.add(currentQuestion.q);
-    const available = QUESTION_POOL.filter(item => {
-        if (!item?.q || usedTexts.has(item.q)) return false;
-        const hasImage = questionHasDuelImageContent(item);
-        return mode === 'image' ? hasImage : !hasImage;
-    });
-    if (!available.length) return null;
-    return shuffleQuestionOptions({ ...available[Math.floor(Math.random() * available.length)] });
+    const usedIds = new Set((currentRoomData?.questions || []).map(getDuelQuestionId));
+    if (currentQuestion) usedIds.add(getDuelQuestionId(currentQuestion));
+    const pool = filterDuelQuestionMapByMode(getUniqueDuelQuestionMap(), mode);
+    const memory = getProfileQuestionMemory(currentProfile, pool);
+    const available = [...pool].filter(([id]) => !usedIds.has(id));
+    const unseen = available.filter(([id]) => !memory.seenSet.has(id));
+    const candidates = unseen.length ? unseen : available.filter(([id]) => !memory.recentSet.has(id));
+    const eligible = candidates.length ? candidates : available;
+    if (!eligible.length) return null;
+    return shuffleQuestionOptions(eligible[Math.floor(Math.random() * eligible.length)][1]);
 }
 
 function updateDuelLifelineButtons(player, isAnswered) {
@@ -2046,18 +2043,22 @@ async function persistProfileQuestionMemory(profileId, seenIds, recentIds) {
 
 async function syncCurrentPlayerQuestionMemory(roomData = currentRoomData) {
     if (!roomData?.questions?.length || !currentProfile?.id) return;
-    const questionMap = getUniqueDuelQuestionMap();
+    const allQuestions = getUniqueDuelQuestionMap();
+    const questionMap = filterDuelQuestionMapByMode(allQuestions, roomData.quizMode || 'knowledge');
     const selectedIds = roomData.questions.map(getDuelQuestionId).filter(id => questionMap.has(id));
     if (!selectedIds.length) return;
     const signature = `${roomData.code || currentRoomCode}:${selectedIds.join('|')}`;
     if (duelQuestionMemorySignature === signature) return;
 
-    const memory = getProfileQuestionMemory(currentProfile, questionMap, roomData.questions.length);
-    const nextSeenIds = mergeDuelQuestionIds(memory.seenIds, selectedIds, questionMap.size);
+    // Reset and count exhaustion per mode, while preserving the other mode.
+    const memory = getProfileQuestionMemory(currentProfile, questionMap);
+    const otherSeen = normalizeDuelQuestionIdList(currentProfile.seenQuestionIds, allQuestions).filter(id => !questionMap.has(id));
+    const otherRecent = normalizeDuelQuestionIdList(currentProfile.recentQuestionIds, allQuestions).filter(id => !questionMap.has(id));
+    const nextSeenIds = mergeDuelQuestionIds(otherSeen, mergeDuelQuestionIds(memory.seenIds, selectedIds));
     const nextRecentIds = mergeDuelQuestionIds(
-        memory.recentIds.filter(id => !selectedIds.includes(id)),
-        selectedIds,
-        Math.max(roomData.questions.length * 4, DUEL_QUESTION_MEMORY_RECENT_LIMIT)
+        otherRecent,
+        mergeDuelQuestionIds(memory.recentIds.filter(id => !selectedIds.includes(id)), selectedIds,
+            Math.max(roomData.questions.length * 4, DUEL_QUESTION_MEMORY_RECENT_LIMIT))
     );
     duelQuestionMemorySignature = signature;
     await persistProfileQuestionMemory(currentProfile.id, nextSeenIds, nextRecentIds);

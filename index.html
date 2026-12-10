@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lobby Μονομαχίας</title>
+    <title>Μονομαχία | Quiz Nights</title>
     <style>
         :root {
             --bg: #0f172a;
@@ -720,6 +720,59 @@
                 line-height: 1.15;
             }
         }
+        body::after { display:none; }
+        .app { max-width:1050px; }
+        .home-logo-btn { position:relative; top:auto; left:auto; width:52px; height:52px; padding:3px; margin:0 auto .65rem; border-radius:14px; }
+        .home-logo-btn img { border-radius:10px; }
+        .app :is(button,input,select,summary,a):focus-visible { outline:2px solid #a5e2ff; outline-offset:3px; }
+        .duel-section-heading { margin:0 0 1.15rem; }
+        .duel-kicker { color:#b6d6ef; font-size:.73rem; font-weight:800; letter-spacing:.13em; }
+        .duel-section-heading h1, .duel-room-title h1 { color:#f0f9ff; margin:.25rem 0 .4rem; font-size:clamp(1.48rem,3.8vw,2rem); }
+        #scr-auth { max-width:650px; margin:0 auto; }
+        #scr-auth .auth-box { margin-bottom:0; }
+        .duel-launch-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.9rem; }
+        .duel-launch-card {
+            min-width:0; display:flex; flex-direction:column; gap:.7rem;
+            border:1px solid #3972a4; padding:1.15rem; border-radius:18px;
+            background:linear-gradient(140deg,#164886,#28336e 55%,#47246c);
+        }
+        .duel-launch-join { border-color:#3b8c76; background:linear-gradient(140deg,#12495c,#11564d 55%,#1d5e43); }
+        .duel-launch-card h2 { color:#f8fafc; margin:0; font-size:1.23rem; }
+        .duel-launch-card p { color:#eef4fa; line-height:1.5; font-size:.9rem; }
+        .duel-create-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem; }
+        .duel-create-mode { grid-column:1 / -1; }
+        .duel-create-options label, .duel-join-form label { display:grid; gap:.3rem; min-width:0; color:#f1f5f9; font-size:.84rem; font-weight:650; }
+        .duel-create-options select { min-width:0; width:100%; min-height:44px; padding:.45rem; color:#f8fafc; background:#0b182c; border:1px solid #52668a; border-radius:10px; font:inherit; }
+        .duel-create-cta, .duel-join-cta, .duel-copy-code { min-height:44px; background:#e4efff; color:#152b58; margin-top:auto; }
+        .duel-join-cta { background:#e3fbef; color:#104734; }
+        .duel-join-form { display:grid; gap:.5rem; margin-top:auto; }
+        .duel-join-form input { text-transform:uppercase; }
+        .duel-utility { border-bottom:1px solid #415269; color:#d5e3ef; margin-top:.4rem; }
+        .duel-utility summary { padding:.85rem 0; cursor:pointer; font-weight:650; }
+        .duel-utility > p { padding-bottom:.75rem; }
+        .duel-utility .lobby-actions { margin:.6rem 0 .8rem; }
+        .duel-room-heading { display:grid; gap:.7rem; margin-bottom:.75rem; }
+        .duel-room-title { display:flex; align-items:start; justify-content:space-between; gap:.5rem; }
+        .duel-room-exit { width:auto; min-width:44px; min-height:44px; }
+        .duel-room-invite { display:flex; align-items:center; flex-wrap:wrap; gap:.55rem .85rem; padding:.65rem; border:1px solid #485d78; border-radius:14px; background:#132238; }
+        .duel-room-code { display:grid; gap:.24rem; width:max-content; }
+        .duel-room-code .code-pill { user-select:all; line-height:1.15; }
+        .duel-copy-code { width:auto; margin:0; }
+        .duel-copy-status { color:#cce9f5; font-size:.82rem; }
+        .duel-copy-status:empty { display:none; }
+        .duel-waiting { margin:0 0 .75rem; }
+        .duel-chat-jump { display:none; color:#bae6fd; font-size:.88rem; width:max-content; max-width:100%; }
+        .duel-question-shell:has(> #question-area-game.hidden) { display:none; }
+        @media (max-width:920px) { .duel-chat-jump { display:inline-block; } }
+        @media (max-width:640px) {
+            body { padding:.75rem; }
+            .app { padding-top:0; }
+            .card { padding:.95rem; }
+            .duel-launch-grid { grid-template-columns:1fr; gap:.7rem; }
+            .duel-launch-card { padding:.85rem; }
+            .duel-utility .lobby-actions { grid-template-columns:repeat(2,minmax(0,1fr)); }
+            .roster-grid { grid-template-columns:1fr; }
+        }
 </style>
 </head>
 <body>
@@ -728,21 +781,19 @@
 </button>
 <div class="app">
     <div id="scr-auth" class="card">
-        <h1>Quiz Rooms</h1>
-        <p class="lead">Κάνε register ή login και κράτα μόνιμα το profile σου με nickname, avatar και live rooms.</p>
-        <div class="tip-box">
-            <strong>Πώς παίζεται:</strong> Κάθε room δίνει 10 τυχαίες ερωτήσεις από το κοινό pool. Όλοι οι παίκτες βλέπουν το ίδιο set, απαντούν με τον δικό τους ρυθμό και παρακολουθούν live score και chat.
+        <div class="duel-section-heading"><p class="duel-kicker">QUIZ NIGHTS · ONLINE</p><h1>Μονομαχία</h1>
+            <p>Συνδέσου για να δημιουργήσεις δωμάτιο ή να μπεις σε παιχνίδι φίλων.</p>
         </div>
         <div class="auth-box status-box">
             <h2>Λογαριασμός Παίκτη</h2>
             <div class="grid-2">
-                <input id="auth-email" type="email" placeholder="Email">
-                <input id="auth-password" type="password" placeholder="Password">
+                <input id="auth-email" type="email" aria-label="Email" placeholder="Email" autocomplete="email">
+                <input id="auth-password" type="password" aria-label="Κωδικός" placeholder="Κωδικός" autocomplete="current-password">
             </div>
             <div class="auth-actions">
                 <button onclick="registerAccount()">Δημιουργία Λογαριασμού</button>
-                <button class="salmon-btn" onclick="loginAccount()">Login</button>
-                <button class="google-btn" onclick="loginWithGoogle()">Google Login</button>
+                <button class="salmon-btn" onclick="loginAccount()">Σύνδεση</button>
+                <button class="google-btn" onclick="loginWithGoogle()">Σύνδεση με Google</button>
             </div>
             <div id="auth-status" class="auth-note">Σύνδεσε πρώτα λογαριασμό και μετά αποθήκευσε το profile σου.</div>
         </div>
@@ -766,61 +817,94 @@
                     <button class="secondary" onclick="changeAccountPassword()">Αλλαγή Κωδικού</button>
                 </div>
                 <button onclick="saveProfile()">Αποθήκευση Προφίλ</button>
-                <button class="secondary" id="btn-back-lobby" onclick="backToLobby()">Back to Lobby</button>
+                <button class="secondary" id="btn-back-lobby" onclick="backToLobby()">Επιστροφή στα δωμάτια</button>
             </div>
         </div>
     </div>
 
-        <div id="scr-lobby" class="card hidden">
-            <h1>Lobby Μονομαχίας</h1>
-            <p class="lead">Φτιάξε νέο room ή μπες σε room φίλου σου με τον κωδικό.</p>
-            <div id="lobby-profile-card" class="player-card"></div>
-            <div class="lobby-actions" style="margin-top:1rem;">
-                <button onclick="createRoom()">Δημιουργία Room</button>
-                <button class="secondary" onclick="goToProfile()">Επεξεργασία Προφίλ</button>
-                <button class="secondary" onclick="logoutAccount()">Logout</button>
-                <button class="secondary" onclick="goToMainPage()">Back to Main Page</button>
-                <button class="secondary duel-music-toggle" onclick="toggleDuelMusic()">🎼 Μουσική Off</button>
-            </div>
-            <div class="room-limit-row">
-                <div class="small">Μέγιστος αριθμός παικτών για νέο room</div>
-                <select id="room-player-limit"></select>
-            </div>
-            <div class="room-limit-row">
-                <div class="small">Πλήθος ερωτήσεων για νέο room</div>
-                <select id="room-question-count"></select>
-            </div>
-            <div class="room-limit-row">
-                <div class="small">Τύπος quiz για νέο room</div>
-                <select id="room-quiz-mode"></select>
-            </div>
-            <div class="join-row">
-                <input id="join-room-code" type="text" placeholder="Κωδικός room" maxlength="6">
-                <button style="width:auto; padding:12px 18px;" onclick="joinRoom()">Join</button>
-            </div>
-        <p class="small" style="margin-top:12px;">Τα rooms υποστηρίζουν από 1 έως 20 παίκτες. Το ίδιο σετ ερωτήσεων μοιράζεται σε όλους και το σκορ ενημερώνεται live.</p>
+    <main id="scr-lobby" class="card hidden" aria-labelledby="duel-lobby-title">
+        <header class="duel-section-heading">
+            <p class="duel-kicker">QUIZ NIGHTS · ONLINE</p>
+            <h1 id="duel-lobby-title">Μονομαχία</h1>
+            <p>Άνοιξε νέο δωμάτιο ή μπες με κωδικό.</p>
+        </header>
+        <div class="duel-launch-grid">
+            <section class="duel-launch-card duel-launch-create" aria-labelledby="duel-create-title">
+                <h2 id="duel-create-title">Νέο δωμάτιο</h2>
+                <p>Διάλεξε παιχνίδι και στείλε τον κωδικό στους φίλους σου.</p>
+                <div class="duel-create-options">
+                    <label class="duel-create-mode" for="room-quiz-mode">Τύπος κουίζ
+                        <select id="room-quiz-mode"></select>
+                    </label>
+                    <label for="room-player-limit">Μέγιστοι παίκτες
+                        <select id="room-player-limit"></select>
+                    </label>
+                    <label for="room-question-count">Ερωτήσεις
+                        <select id="room-question-count"></select>
+                    </label>
+                </div>
+                <button type="button" class="duel-create-cta" onclick="createRoom()">Δημιούργησε δωμάτιο</button>
+            </section>
+            <section class="duel-launch-card duel-launch-join" aria-labelledby="duel-join-title">
+                <h2 id="duel-join-title">Έχεις κωδικό;</h2>
+                <p>Γράψε τον κωδικό που σου έδωσε ο φίλος σου.</p>
+                <form class="duel-join-form" onsubmit="joinRoom(); return false;">
+                    <label for="join-room-code">Κωδικός δωματίου</label>
+                    <input id="join-room-code" type="text" placeholder="π.χ. ABC123" maxlength="6" autocapitalize="characters" autocomplete="off" spellcheck="false" required>
+                    <button type="submit" class="duel-join-cta">Μπες στο δωμάτιο</button>
+                </form>
+            </section>
         </div>
+        <details class="duel-utility">
+            <summary>Πώς παίζεται</summary>
+            <p>Όλοι παίζουν το ίδιο σετ ερωτήσεων με τον δικό τους ρυθμό. Το σκορ ενημερώνεται ζωντανά. Το δωμάτιο χωράει 1 έως 20 παίκτες.</p>
+        </details>
+        <details class="duel-utility">
+            <summary>Προφίλ και ρυθμίσεις</summary>
+            <div id="lobby-profile-card" class="player-card"></div>
+            <div class="lobby-actions">
+                <button type="button" class="secondary" onclick="goToProfile()">Επεξεργασία προφίλ</button>
+                <button type="button" class="secondary duel-music-toggle" onclick="toggleDuelMusic()">🎼 Μουσική Off</button>
+                <button type="button" class="secondary" onclick="goToMainPage()">Κεντρική σελίδα</button>
+                <button type="button" class="secondary" onclick="logoutAccount()">Αποσύνδεση</button>
+            </div>
+        </details>
+    </main>
 
     <div id="scr-room" class="hidden">
         <div class="duel-layout">
             <div class="card">
-                <div class="room-meta">
-                    <span class="code-pill" id="room-code-pill">ROOM</span>
-                    <span id="room-status-text">Αναμονή για αντίπαλο...</span>
-                    <button class="secondary" style="width:auto; padding:8px 12px;" onclick="leaveRoom()">Έξοδος</button>
+                <header class="duel-room-heading">
+                    <div class="duel-room-title">
+                        <div>
+                            <p class="duel-kicker">QUIZ NIGHTS · ONLINE</p>
+                            <h1>Δωμάτιο μονομαχίας</h1>
+                        </div>
+                        <button type="button" class="duel-room-exit secondary" onclick="leaveRoom()">Έξοδος</button>
+                    </div>
+                    <div class="duel-room-invite">
+                        <div class="duel-room-code">
+                            <span class="small">Κωδικός δωματίου</span>
+                            <strong class="code-pill" id="room-code-pill">ROOM</strong>
+                        </div>
+                        <button type="button" class="duel-copy-code" onclick="copyDuelRoomCode()">Αντιγραφή κωδικού</button>
+                        <span id="duel-copy-status" role="status" class="duel-copy-status"></span>
+                    </div>
+                    <p id="room-status-text" role="status">Αναμονή για παίκτες…</p>
+                    <a class="duel-chat-jump" href="#duel-chat-panel">Πήγαινε στη συνομιλία</a>
+                </header>
+                <div id="question-area-wait" class="status-box duel-waiting">
+                    Στείλε τον κωδικό στους φίλους σου. Η μονομαχία ξεκινά αυτόματα μόλις μπει άλλος παίκτης.
                 </div>
                 <div class="room-roster">
-                    <div class="small">Παίκτες room</div>
+                    <div class="small">Παίκτες δωματίου</div>
                     <div id="room-roster" class="roster-grid"></div>
                 </div>
                 <div class="duel-top" style="margin-bottom:12px;">
                     <div id="you-card" class="player-card you"></div>
                     <div id="opponent-card" class="player-card"></div>
                 </div>
-                <div class="question-card">
-                    <div id="question-area-wait" class="status-box">
-                        Μόλις μπουν και οι υπόλοιποι παίκτες, η μονομαχία θα ξεκινήσει αυτόματα.
-                    </div>
+                <div class="question-card duel-question-shell">
                     <div id="question-area-game" class="hidden">
                         <div class="room-meta" style="margin-bottom:10px;">
                             <span id="duel-progress-text">Ερώτηση 1/10</span>
@@ -848,9 +932,9 @@
                     </div>
                 </div>
             </div>
-            <div class="chat-card">
+            <section class="chat-card" id="duel-chat-panel" aria-labelledby="duel-chat-title">
                 <div>
-                    <h2>Live Chat</h2>
+                    <h2 id="duel-chat-title">Συνομιλία</h2>
                     <p class="small">Μπορείτε να μιλάτε μεταξύ σας όσο παίζετε.</p>
                 </div>
                 <div id="chat-list" class="chat-list"></div>
@@ -869,7 +953,7 @@
                     </div>
                     <button onclick="sendChatMessage()">Αποστολή</button>
                 </div>
-            </div>
+            </section>
         </div>
     </div>
 </div>
@@ -2468,9 +2552,21 @@ window.joinRoom = async function joinRoom() {
     await openRoom(code);
 };
 
+window.copyDuelRoomCode = async function copyDuelRoomCode() {
+    if (!currentRoomCode) return;
+    const message = $('duel-copy-status');
+    try {
+        await navigator.clipboard.writeText(currentRoomCode);
+        message.textContent = 'Ο κωδικός αντιγράφηκε.';
+    } catch {
+        message.textContent = 'Πάτησε παρατεταμένα πάνω στον κωδικό για αντιγραφή.';
+    }
+};
+
 async function openRoom(code) {
     currentRoomCode = code;
     $('room-code-pill').textContent = code;
+    $('duel-copy-status').textContent = '';
     show('scr-room');
     subscribeRoom(code);
     subscribeMessages(code);
@@ -2633,8 +2729,8 @@ function renderRoom() {
     const totalQuestions = currentRoomData.questionCount || currentRoomData.questions?.length || QUESTIONS_PER_DUEL;
     const quizModeLabel = DUEL_QUIZ_MODE_LABELS[currentRoomData.quizMode || 'knowledge'] || DUEL_QUIZ_MODE_LABELS.knowledge;
     $('room-status-text').textContent =
-        status === 'waiting' ? `Αναμονή για παίκτες... (${playerCount}/${roomCapacity}) · ${totalQuestions} ερωτήσεις · ${quizModeLabel}` :
-        status === 'active' ? `Το room είναι ενεργό · ${playerCount}/${roomCapacity} παίκτες · ${totalQuestions} ερωτήσεις · ${quizModeLabel}` :
+        status === 'waiting' ? `Αναμονή για παίκτες (${playerCount}/${roomCapacity}) · ${totalQuestions} ερωτήσεις · ${quizModeLabel}` :
+        status === 'active' ? `Η μονομαχία ξεκίνησε · ${playerCount}/${roomCapacity} παίκτες · ${totalQuestions} ερωτήσεις · ${quizModeLabel}` :
         `Η μονομαχία ολοκληρώθηκε · ${totalQuestions} ερωτήσεις · ${quizModeLabel}`;
 
     renderRoomRoster();

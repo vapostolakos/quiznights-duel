@@ -7,10 +7,7 @@ const statePath = path.join(root, 'automation-data', 'question-generator-state.j
 const outputPath = path.join(root, 'Quiz12-auto-questions.js');
 const userImageRoot = path.join(root, 'assets', 'images', 'questions');
 
-const RUN_GENERAL_COUNT = 20;
-
 const DEFAULT_STATE = {
-  generalOffset: 0,
   assetImageSignature: '',
   processedImageAssets: [],
   lastGeneratedAt: ''
@@ -323,10 +320,10 @@ const processedSet = new Set(processedImageAssets.filter(item => currentAssetSet
 const newImageEntries = currentAssets.filter(item => !processedSet.has(item.relativePath));
 const newImageQuestions = newImageEntries.flatMap(entry => buildImageQuestionsForEntry(entry, currentAssets));
 
-const generalSelection = rotate(generalBank, state.generalOffset || 0).slice(0, Math.min(RUN_GENERAL_COUNT, generalBank.length));
 const generatedQuestions = [...preservedImageQuestions, ...newImageQuestions];
 
-for (const entry of generalSelection) {
+// Keep the full source bank available; the game rotates questions per player.
+for (const entry of generalBank) {
   generatedQuestions.push({
     id: entry.id,
     q: entry.q,
@@ -339,14 +336,19 @@ for (const entry of generalSelection) {
 }
 
 const fileBody = `window.QUIZ12_AUTO_QUESTIONS = ${JSON.stringify(generatedQuestions, null, 2)};\n`;
-fs.writeFileSync(outputPath, fileBody, 'utf8');
+const outputChanged = !fs.existsSync(outputPath) || fs.readFileSync(outputPath, 'utf8') !== fileBody;
+if (outputChanged) fs.writeFileSync(outputPath, fileBody, 'utf8');
 
-state.generalOffset = generalBank.length
-  ? ((state.generalOffset || 0) + RUN_GENERAL_COUNT) % generalBank.length
-  : 0;
-state.assetImageSignature = currentAssetSignature;
-state.processedImageAssets = [...new Set([...processedSet, ...newImageEntries.map(item => item.relativePath)])].sort();
-state.lastGeneratedAt = new Date().toISOString();
-fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + '\n', 'utf8');
+const nextProcessedImageAssets = [...new Set([...processedSet, ...newImageEntries.map(item => item.relativePath)])].sort();
+const inventoryChanged = 'generalOffset' in state
+  || state.assetImageSignature !== currentAssetSignature
+  || JSON.stringify(state.processedImageAssets) !== JSON.stringify(nextProcessedImageAssets);
+if (outputChanged || inventoryChanged) {
+  delete state.generalOffset;
+  state.assetImageSignature = currentAssetSignature;
+  state.processedImageAssets = nextProcessedImageAssets;
+  state.lastGeneratedAt = new Date().toISOString();
+  fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + '\n', 'utf8');
+}
 
-console.log(`Generated ${generatedQuestions.length} auto questions (${newImageQuestions.length} new image questions).`);
+console.log(`Available: ${generalBank.length} general-knowledge questions and ${generatedQuestions.length - generalBank.length} image questions (${newImageQuestions.length} new image questions).`);
